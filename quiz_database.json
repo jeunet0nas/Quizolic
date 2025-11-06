@@ -1,0 +1,2810 @@
+{
+  "Quiz: Testing and Debugging": [
+    {
+      "question": "Mục đích chính của hoạt động Testing trong phát triển phần mềm Android là gì?",
+      "type": "single",
+      "options": [
+        { "text": "Tìm và sửa lỗi trong ứng dụng.", "isCorrect": false },
+        {
+          "text": "Xác minh rằng phần mềm đáp ứng đúng yêu cầu và hoạt động ổn định.",
+          "isCorrect": true
+        },
+        { "text": "Tối ưu hiệu năng CPU và bộ nhớ.", "isCorrect": false },
+        { "text": "Ghi lại các log khi ứng dụng chạy.", "isCorrect": false }
+      ],
+      "correctAnswers": [
+        "Xác minh rằng phần mềm đáp ứng đúng yêu cầu và hoạt động ổn định."
+      ]
+    },
+    {
+      "question": "Trong Logcat, thành phần nào cho biết mức độ nghiêm trọng của thông điệp log?",
+      "type": "single",
+      "options": [
+        { "text": "Tag", "isCorrect": false },
+        { "text": "PID/TID", "isCorrect": false },
+        { "text": "Priority", "isCorrect": true },
+        { "text": "Package", "isCorrect": false }
+      ],
+      "correctAnswers": ["Priority"]
+    },
+    {
+      "question": "Thứ tự mức độ log trong Android từ thấp đến cao là gì?",
+      "type": "single",
+      "options": [
+        {
+          "text": "DEBUG < INFO < WARN < ERROR < ASSERT < VERBOSE",
+          "isCorrect": false
+        },
+        {
+          "text": "VERBOSE < DEBUG < INFO < WARN < ERROR < ASSERT",
+          "isCorrect": true
+        },
+        {
+          "text": "INFO < DEBUG < VERBOSE < WARN < ERROR < ASSERT",
+          "isCorrect": false
+        },
+        {
+          "text": "VERBOSE < INFO < DEBUG < WARN < ERROR < ASSERT",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswers": ["VERBOSE < DEBUG < INFO < WARN < ERROR < ASSERT"]
+    },
+    {
+      "question": "Trong Android Studio, cú pháp Log.e(\"MainActivity\", \"Failed to parse data\", e); có ý nghĩa gì?",
+      "type": "single",
+      "options": [
+        {
+          "text": "Ghi một log ở mức ERROR kèm thông tin ngoại lệ.",
+          "isCorrect": true
+        },
+        {
+          "text": "Ghi một log ở mức INFO khi dữ liệu tải thành công.",
+          "isCorrect": false
+        },
+        {
+          "text": "Ghi một log ở mức WARNING khi người dùng nhấn nút.",
+          "isCorrect": false
+        },
+        { "text": "Ghi log hiển thị giá trị biến.", "isCorrect": false }
+      ],
+      "correctAnswers": ["Ghi một log ở mức ERROR kèm thông tin ngoại lệ."]
+    },
+    {
+      "question": "Mô hình AAA (Arrange – Act – Assert) trong Unit Test được hiểu đúng là:",
+      "type": "single",
+      "options": [
+        {
+          "text": "Sắp xếp dữ liệu – Tính toán – Hiển thị kết quả.",
+          "isCorrect": false
+        },
+        {
+          "text": "Chuẩn bị dữ liệu – Gỡ lỗi – Kiểm chứng kết quả.",
+          "isCorrect": false
+        },
+        {
+          "text": "Chuẩn bị dữ liệu – Thực thi hàm – Ánh xạ dữ liệu.",
+          "isCorrect": false
+        },
+        {
+          "text": "Chuẩn bị dữ liệu – Thực thi hàm – Kiểm chứng kết quả.",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswers": [
+        "Chuẩn bị dữ liệu – Thực thi hàm – Kiểm chứng kết quả."
+      ]
+    },
+    {
+      "question": "Trong JUnit 4, khi một test case có @Test(expected = Exception.class) và phương thức không ném exception, điều gì xảy ra?",
+      "type": "single",
+      "options": [
+        { "text": "Test bị bỏ qua.", "isCorrect": false },
+        { "text": "Test được đánh dấu Passed.", "isCorrect": false },
+        { "text": "Test thất bại.", "isCorrect": true },
+        { "text": "Toàn bộ test khác dừng lại.", "isCorrect": false }
+      ],
+      "correctAnswers": ["Test thất bại."]
+    },
+    {
+      "question": "JUnit giúp lập trình viên kiểm thử điều gì?",
+      "type": "single",
+      "options": [
+        { "text": "Giao diện người dùng (UI)", "isCorrect": false },
+        { "text": "Logic của từng hàm, lớp nhỏ", "isCorrect": true },
+        { "text": "Tốc độ tải ứng dụng", "isCorrect": false },
+        { "text": "Khả năng tương thích với phần cứng", "isCorrect": false }
+      ],
+      "correctAnswers": ["Logic của từng hàm, lớp nhỏ"]
+    },
+    {
+      "question": "Thứ tự mức độ log trong Android từ cao đến thấp là gì?",
+      "type": "single",
+      "options": [
+        {
+          "text": "ASSERT > ERROR > WARN > INFO > DEBUG > VERBOSE",
+          "isCorrect": true
+        },
+        {
+          "text": "VERBOSE > DEBUG > INFO > WARN > ERROR > ASSERT",
+          "isCorrect": false
+        },
+        {
+          "text": "ERROR > WARN > INFO > DEBUG > ASSERT > VERBOSE",
+          "isCorrect": false
+        },
+        {
+          "text": "ASSERT > WARN > ERROR > INFO > DEBUG > VERBOSE",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswers": ["ASSERT > ERROR > WARN > INFO > DEBUG > VERBOSE"]
+    },
+    {
+      "question": "Khi nào nên dùng Instrumented Test thay vì Local Unit Test?",
+      "type": "single",
+      "options": [
+        {
+          "text": "Khi test hàm tính toán đơn giản, không phụ thuộc Android framework.",
+          "isCorrect": false
+        },
+        {
+          "text": "Khi test giao diện, cơ sở dữ liệu hoặc thành phần cần Android framework.",
+          "isCorrect": true
+        },
+        {
+          "text": "Khi muốn chạy test nhanh trên máy tính, không cần thiết bị thật.",
+          "isCorrect": false
+        },
+        {
+          "text": "Khi test chỉ xử lý logic nội bộ, không truy cập tài nguyên hệ thống.",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswers": [
+        "Khi test giao diện, cơ sở dữ liệu hoặc thành phần cần Android framework."
+      ]
+    },
+    {
+      "question": "Trong mô hình AAA của Unit Test, bước Act có ý nghĩa là gì?",
+      "type": "single",
+      "options": [
+        { "text": "Chuẩn bị dữ liệu đầu vào", "isCorrect": false },
+        { "text": "Gọi hàm cần kiểm thử", "isCorrect": true },
+        { "text": "So sánh kết quả mong đợi", "isCorrect": false },
+        { "text": "Ghi log ra Logcat", "isCorrect": false }
+      ],
+      "correctAnswers": ["Gọi hàm cần kiểm thử"]
+    },
+    {
+      "question": "Annotation nào trong JUnit được dùng để đánh dấu một phương thức là test case?",
+      "type": "single",
+      "options": [
+        { "text": "@Before", "isCorrect": false },
+        { "text": "@Test", "isCorrect": true },
+        { "text": "@After", "isCorrect": false },
+        { "text": "@RunWith", "isCorrect": false }
+      ],
+      "correctAnswers": ["@Test"]
+    },
+    {
+      "question": "Khi muốn lọc log chỉ của ứng dụng hiện tại trong Android Studio, cú pháp đúng là:",
+      "type": "single",
+      "options": [
+        { "text": "tag:MyApp", "isCorrect": false },
+        { "text": "package:mine", "isCorrect": true },
+        { "text": "level:ERROR", "isCorrect": false },
+        { "text": "process:MainActivity", "isCorrect": false }
+      ],
+      "correctAnswers": ["package:mine"]
+    },
+    {
+      "question": "Trong quy trình kiểm thử tự động của công ty Braze, việc tích hợp Logcat vào JUnit có mục đích chính là gì?",
+      "type": "single",
+      "options": [
+        {
+          "text": "Thu thập log của tiến trình đang chạy và gắn vào báo cáo lỗi khi test thất bại.",
+          "isCorrect": true
+        },
+        {
+          "text": "Tự động phát hiện và dừng test khi Logcat ghi nhận lỗi nghiêm trọng.",
+          "isCorrect": false
+        },
+        {
+          "text": "Gộp log từ nhiều thiết bị thử nghiệm vào cùng một bản báo cáo.",
+          "isCorrect": false
+        },
+        {
+          "text": "Ghi log mức INFO trong quá trình test để theo dõi trạng thái hệ thống.",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswers": [
+        "Thu thập log của tiến trình đang chạy và gắn vào báo cáo lỗi khi test thất bại."
+      ]
+    },
+    {
+      "question": "Trong JUnit 5, annotation nào giúp nhóm các test có cùng ngữ cảnh thành từng khối logic riêng?",
+      "type": "single",
+      "options": [
+        { "text": "@DisplayName", "isCorrect": false },
+        { "text": "@BeforeAll", "isCorrect": false },
+        { "text": "@Nested", "isCorrect": true },
+        { "text": "@ParameterizedTest", "isCorrect": false }
+      ],
+      "correctAnswers": ["@Nested"]
+    },
+    {
+      "question": "Bạn viết Log.d(\"MyTag\", \"Data update\"), nhưng nó không xuất hiện trong Logcat, ngay cả khi bạn đặt 'Show all'. Tại sao?",
+      "type": "single",
+      "options": [
+        { "text": "Log.d đã lỗi thời (deprecated).", "isCorrect": false },
+        {
+          "text": "Android Studio tự động ẩn Log.d trừ khi bạn tạo cấu hình lọc riêng.",
+          "isCorrect": false
+        },
+        {
+          "text": "Log.d đã lỗi thời VÀ nhiều thiết bị thật chặn log Mức Debug (D).",
+          "isCorrect": false
+        },
+        {
+          "text": "Nhiều thiết bị thật có mặc định là chặn log Mức Debug (D).",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswers": [
+        "Nhiều thiết bị thật có mặc định là chặn log Mức Debug (D)."
+      ]
+    }
+  ],
+  "Quiz: AI in Applications": [
+    {
+      "question": "Chủ đề chính của bài seminar này là gì?",
+      "type": "single",
+      "options": [
+        { "text": "Ứng dụng Tensorflow Lite", "isCorrect": true },
+        { "text": "Phân tích và so sánh PyTorch", "isCorrect": false },
+        {
+          "text": "Bảo mật và đạo đức trong AI nói chung",
+          "isCorrect": false
+        },
+        { "text": "Lập trình ứng dụng di động cơ bản", "isCorrect": false }
+      ],
+      "correctAnswers": ["Ứng dụng Tensorflow Lite"]
+    },
+    {
+      "question": "Trong phần 'Mở đầu', mô hình nào được nhắc đến cùng với MobileNet như ví dụ triển khai AI trên di động?",
+      "type": "single",
+      "options": [
+        { "text": "ResNet", "isCorrect": false },
+        { "text": "PoseNet", "isCorrect": true },
+        { "text": "BlazeFace", "isCorrect": false },
+        { "text": "EfficientNet", "isCorrect": false }
+      ],
+      "correctAnswers": ["PoseNet"]
+    },
+    {
+      "question": "Công cụ nào của Google cho phép cập nhật mô hình AI từ xa mà không cần cập nhật lại ứng dụng?",
+      "type": "single",
+      "options": [
+        { "text": "Android Studio", "isCorrect": false },
+        { "text": "ML Kit", "isCorrect": false },
+        { "text": "Firebase ML", "isCorrect": true },
+        { "text": "TensorFlow Lite Converter", "isCorrect": false }
+      ],
+      "correctAnswers": ["Firebase ML"]
+    },
+    {
+      "question": "Loại mô hình AI nào được sử dụng làm ví dụ chính trong báo cáo để nhận diện cảm xúc khuôn mặt?",
+      "type": "single",
+      "options": [
+        { "text": "Mạng nơ-ron tích chập (CNN)", "isCorrect": true },
+        { "text": "Mạng nơ-ron hồi quy (RNN)", "isCorrect": false },
+        { "text": "Mô hình Transformer", "isCorrect": false },
+        {
+          "text": "Mô hình cây quyết định (Decision Tree)",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswers": ["Mạng nơ-ron tích chập (CNN)"]
+    },
+    {
+      "question": "Định dạng tệp tin cuối cùng của mô hình sau khi được chuyển đổi để chạy trên thiết bị di động là gì?",
+      "type": "single",
+      "options": [
+        { "text": ".pb (Protocol Buffer)", "isCorrect": false },
+        { "text": ".tflite", "isCorrect": true },
+        { "text": ".json", "isCorrect": false },
+        { "text": ".apk (Android Package)", "isCorrect": false }
+      ],
+      "correctAnswers": [".tflite"]
+    },
+    {
+      "question": "Kỹ thuật tối ưu nào giúp giảm kích thước mô hình bằng cách chuyển trọng số từ float32 sang int8?",
+      "type": "single",
+      "options": [
+        { "text": "Quantization (Lượng tử hóa)", "isCorrect": true },
+        { "text": "Pruning (Tỉa mạng nơ-ron)", "isCorrect": false },
+        {
+          "text": "Knowledge Distillation (Chưng cất tri thức)",
+          "isCorrect": false
+        },
+        {
+          "text": "Data Augmentation (Tăng cường dữ liệu)",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswers": ["Quantization (Lượng tử hóa)"]
+    },
+    {
+      "question": "Để tăng tốc độ suy luận trên phần cứng AI chuyên biệt (như NPU), TensorFlow Lite sử dụng thành phần nào?",
+      "type": "single",
+      "options": [
+        { "text": "UI Thread (Luồng giao diện)", "isCorrect": false },
+        {
+          "text": "Delegate (ví dụ: GPU Delegate, NNAPI)",
+          "isCorrect": true
+        },
+        { "text": "TFLiteConverter", "isCorrect": false },
+        { "text": "Firebase ML Hosting", "isCorrect": false }
+      ],
+      "correctAnswers": ["Delegate (ví dụ: GPU Delegate, NNAPI)"]
+    },
+    {
+      "question": "Một trong những hạn chế được nêu ra là độ chính xác giảm trong thực tế. Giải pháp khắc phục nào được đề xuất?",
+      "type": "single",
+      "options": [
+        {
+          "text": "Sử dụng mô hình lớn hơn và phức tạp hơn",
+          "isCorrect": false
+        },
+        { "text": "Chỉ chạy mô hình khi có Wi-Fi mạnh", "isCorrect": false },
+        {
+          "text": "Huấn luyện lại mô hình với dữ liệu mở rộng và Data Augmentation",
+          "isCorrect": true
+        },
+        { "text": "Tăng kích thước ảnh đầu vào", "isCorrect": false }
+      ],
+      "correctAnswers": [
+        "Huấn luyện lại mô hình với dữ liệu mở rộng và Data Augmentation"
+      ]
+    },
+    {
+      "question": "Theo so sánh, TensorFlow Lite có ưu điểm gì so với TensorFlow bản desktop?",
+      "type": "single",
+      "options": [
+        { "text": "Luôn có độ chính xác cao hơn", "isCorrect": false },
+        {
+          "text": "Dung lượng mô hình nhỏ hơn và tốc độ nhanh hơn trên di động",
+          "isCorrect": true
+        },
+        { "text": "Hỗ trợ nhiều mô hình phức tạp hơn", "isCorrect": false },
+        { "text": "Chỉ huấn luyện được trên cloud", "isCorrect": false }
+      ],
+      "correctAnswers": [
+        "Dung lượng mô hình nhỏ hơn và tốc độ nhanh hơn trên di động"
+      ]
+    },
+    {
+      "question": "Biện pháp bảo mật quan trọng nhất để bảo vệ dữ liệu khuôn mặt người dùng là gì?",
+      "type": "single",
+      "options": [
+        { "text": "Yêu cầu mật khẩu mạnh", "isCorrect": false },
+        { "text": "Mã hóa file .tflite", "isCorrect": false },
+        {
+          "text": "Gửi dữ liệu lên server mã hóa SSL/TLS",
+          "isCorrect": false
+        },
+        {
+          "text": "Xử lý hoàn toàn trên thiết bị (On-device), không gửi ảnh lên server",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswers": [
+        "Xử lý hoàn toàn trên thiết bị (On-device), không gửi ảnh lên server"
+      ]
+    },
+    {
+      "question": "Để tránh thiên vị (bias) trong AI, giải pháp nào được đề cập?",
+      "type": "single",
+      "options": [
+        {
+          "text": "Chỉ dùng dữ liệu từ một nhóm duy nhất",
+          "isCorrect": false
+        },
+        { "text": "Huấn luyện trên tập dữ liệu đa dạng", "isCorrect": true },
+        { "text": "Tăng tốc độ mô hình", "isCorrect": false },
+        { "text": "Xóa dữ liệu sau mỗi lần dùng", "isCorrect": false }
+      ],
+      "correctAnswers": ["Huấn luyện trên tập dữ liệu đa dạng"]
+    },
+    {
+      "question": "Kỹ thuật Explainable AI (như Grad-CAM) dùng để làm gì?",
+      "type": "single",
+      "options": [
+        { "text": "Tự huấn luyện model mới", "isCorrect": false },
+        {
+          "text": "Trực quan hóa vùng ảnh hưởng để giải thích lý do mô hình đưa ra dự đoán",
+          "isCorrect": true
+        },
+        { "text": "Phân tích cảm xúc nhóm người", "isCorrect": false },
+        { "text": "Chuyển TensorFlow sang ONNX", "isCorrect": false }
+      ],
+      "correctAnswers": [
+        "Trực quan hóa vùng ảnh hưởng để giải thích lý do mô hình đưa ra dự đoán"
+      ]
+    },
+    {
+      "question": "Theo tài liệu, PyTorch mạnh hơn TensorFlow ở điểm nào?",
+      "type": "single",
+      "options": [
+        { "text": "Triển khai end-to-end", "isCorrect": false },
+        {
+          "text": "Nghiên cứu & thử nghiệm mô hình mới (prototyping)",
+          "isCorrect": true
+        },
+        { "text": "Hỗ trợ mobile tốt hơn", "isCorrect": false },
+        { "text": "Tối ưu graph tĩnh", "isCorrect": false }
+      ],
+      "correctAnswers": ["Nghiên cứu & thử nghiệm mô hình mới (prototyping)"]
+    },
+    {
+      "question": "Giải pháp hiệu quả để giảm tiêu thụ pin khi chạy AI liên tục là gì?",
+      "type": "single",
+      "options": [
+        {
+          "text": "Giảm tần suất inference còn 1–2 giây/lần",
+          "isCorrect": true
+        },
+        {
+          "text": "Luôn dùng độ phân giải camera cao nhất",
+          "isCorrect": false
+        },
+        { "text": "Chỉ dùng CPU, tắt GPU delegate", "isCorrect": false },
+        {
+          "text": "Gửi ảnh lên server xử lý thay vì on-device",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswers": ["Giảm tần suất inference còn 1–2 giây/lần"]
+    },
+    {
+      "question": "Những kỹ thuật nào là phương pháp tối ưu hóa mô hình được đề cập?",
+      "type": "multiple",
+      "options": [
+        { "text": "Quantization (Lượng tử hóa)", "isCorrect": true },
+        { "text": "Pruning (Tỉa mạng nơ-ron)", "isCorrect": true },
+        {
+          "text": "Knowledge Distillation (Chưng cất tri thức)",
+          "isCorrect": true
+        },
+        { "text": "Tăng cường kết nối mạng (5G)", "isCorrect": false }
+      ],
+      "correctAnswers": [
+        "Quantization (Lượng tử hóa)",
+        "Pruning (Tỉa mạng nơ-ron)",
+        "Knowledge Distillation (Chưng cất tri thức)"
+      ]
+    }
+  ],
+  "Quiz: Activities and Intents": [
+    {
+      "question": "Thành phần nào trong ứng dụng Android đại diện cho một màn hình giao diện người dùng (UI)?",
+      "type": "single",
+      "options": [
+        { "text": "Intent", "isCorrect": false },
+        { "text": "Activity", "isCorrect": true },
+        { "text": "View", "isCorrect": false },
+        { "text": "Fragment", "isCorrect": false }
+      ],
+      "correctAnswers": ["Activity"]
+    },
+    {
+      "question": "Để Activity chạy đầu tiên khi mở ứng dụng, cần khai báo trong AndroidManifest.xml:",
+      "type": "single",
+      "options": [
+        { "text": "android.intent.category.DEFAULT", "isCorrect": false },
+        { "text": "android.intent.action.VIEW", "isCorrect": false },
+        { "text": "android.intent.action.MAIN", "isCorrect": true },
+        { "text": "android.intent.action.SET_CONTENT", "isCorrect": false }
+      ],
+      "correctAnswers": ["android.intent.action.MAIN"]
+    },
+    {
+      "question": "Category nào giúp Activity xuất hiện trên launcher?",
+      "type": "single",
+      "options": [
+        { "text": "MAIN", "isCorrect": false },
+        { "text": "LAUNCHER", "isCorrect": true },
+        { "text": "DEFAULT", "isCorrect": false },
+        { "text": "HOME", "isCorrect": false }
+      ],
+      "correctAnswers": ["LAUNCHER"]
+    },
+    {
+      "question": "Phương thức nào dùng để gắn file XML layout với Activity?",
+      "type": "single",
+      "options": [
+        { "text": "bindView()", "isCorrect": false },
+        { "text": "setContentView()", "isCorrect": true },
+        { "text": "inflateLayout()", "isCorrect": false },
+        { "text": "attachView()", "isCorrect": false }
+      ],
+      "correctAnswers": ["setContentView()"]
+    },
+    {
+      "question": "Mục đích chính của Intent là gì?",
+      "type": "single",
+      "options": [
+        { "text": "Lưu dữ liệu vào Database", "isCorrect": false },
+        {
+          "text": "Điều hướng và truyền dữ liệu giữa các thành phần",
+          "isCorrect": true
+        },
+        { "text": "Kiểm tra vòng đời Activity", "isCorrect": false },
+        { "text": "Tạo View động", "isCorrect": false }
+      ],
+      "correctAnswers": ["Điều hướng và truyền dữ liệu giữa các thành phần"]
+    },
+    {
+      "question": "Khi cần mở Activity cụ thể trong cùng ứng dụng, ta dùng loại Intent nào?",
+      "type": "single",
+      "options": [
+        { "text": "Implicit Intent", "isCorrect": false },
+        { "text": "Explicit Intent", "isCorrect": true },
+        { "text": "External Intent", "isCorrect": false },
+        { "text": "Public Intent", "isCorrect": false }
+      ],
+      "correctAnswers": ["Explicit Intent"]
+    },
+    {
+      "question": "Khi cần chia sẻ hình ảnh qua ứng dụng khác, ta nên dùng loại Intent nào?",
+      "type": "single",
+      "options": [
+        { "text": "Explicit Intent", "isCorrect": false },
+        { "text": "Implicit Intent", "isCorrect": true },
+        { "text": "Internal Intent", "isCorrect": false },
+        { "text": "Static Intent", "isCorrect": false }
+      ],
+      "correctAnswers": ["Implicit Intent"]
+    },
+    {
+      "question": "Thành phần nào cần khai báo <intent-filter> trong AndroidManifest.xml?",
+      "type": "single",
+      "options": [
+        { "text": "Explicit Intent", "isCorrect": false },
+        { "text": "Implicit Intent", "isCorrect": true },
+        { "text": "Service", "isCorrect": false },
+        { "text": "Database", "isCorrect": false }
+      ],
+      "correctAnswers": ["Implicit Intent"]
+    },
+    {
+      "question": "Phương pháp nào thích hợp để truyền dữ liệu nhỏ, đơn giản giữa các Activity?",
+      "type": "single",
+      "options": [
+        { "text": "SharedPreferences", "isCorrect": false },
+        { "text": "Bundle", "isCorrect": false },
+        { "text": "Intent Extras", "isCorrect": true },
+        { "text": "Database", "isCorrect": false }
+      ],
+      "correctAnswers": ["Intent Extras"]
+    },
+    {
+      "question": "Khi cần lưu dữ liệu lâu dài, có thể đọc lại nhiều lần, nên dùng:",
+      "type": "single",
+      "options": [
+        { "text": "Intent", "isCorrect": false },
+        { "text": "Bundle", "isCorrect": false },
+        { "text": "SharedPreferences", "isCorrect": true },
+        { "text": "putExtra()", "isCorrect": false }
+      ],
+      "correctAnswers": ["SharedPreferences"]
+    },
+    {
+      "question": "Khi truyền đối tượng phức tạp giữa Activity, cách nào được Android khuyến nghị?",
+      "type": "single",
+      "options": [
+        { "text": "Serializable", "isCorrect": false },
+        { "text": "Parcelable", "isCorrect": true },
+        { "text": "Bundle", "isCorrect": false },
+        { "text": "Intent Extra", "isCorrect": false }
+      ],
+      "correctAnswers": ["Parcelable"]
+    },
+    {
+      "question": "Mục đích của Launching Activity for Result là gì?",
+      "type": "single",
+      "options": [
+        {
+          "text": "Mở Activity khác mà không cần phản hồi",
+          "isCorrect": false
+        },
+        { "text": "Nhận dữ liệu trả về từ Activity khác", "isCorrect": true },
+        { "text": "Khởi tạo Service mới", "isCorrect": false },
+        { "text": "Đóng Activity hiện tại", "isCorrect": false }
+      ],
+      "correctAnswers": ["Nhận dữ liệu trả về từ Activity khác"]
+    },
+    {
+      "question": "Ưu điểm nổi bật của Activity Result API so với startActivityForResult() là gì?",
+      "type": "single",
+      "options": [
+        { "text": "Tốc độ nhanh hơn", "isCorrect": false },
+        {
+          "text": "Gắn với lifecycle, nhận kết quả qua callback",
+          "isCorrect": true
+        },
+        { "text": "Tự động lưu dữ liệu", "isCorrect": false },
+        { "text": "Không cần Intent", "isCorrect": false }
+      ],
+      "correctAnswers": ["Gắn với lifecycle, nhận kết quả qua callback"]
+    },
+    {
+      "question": "API nào hiện nay được khuyến nghị để khởi chạy Activity và nhận kết quả an toàn?",
+      "type": "single",
+      "options": [
+        { "text": "startActivityForResult()", "isCorrect": false },
+        { "text": "Activity Result API", "isCorrect": true },
+        { "text": "IntentLauncher", "isCorrect": false },
+        { "text": "ResultManager", "isCorrect": false }
+      ],
+      "correctAnswers": ["Activity Result API"]
+    },
+    {
+      "question": "Trong setOnLongClickListener, nếu hàm trả về true nghĩa là gì?",
+      "type": "single",
+      "options": [
+        { "text": "Không làm gì", "isCorrect": false },
+        { "text": "Sự kiện bị bỏ qua", "isCorrect": false },
+        { "text": "Đã xử lý xong, không truyền tiếp", "isCorrect": true },
+        { "text": "Tiếp tục gọi onClick", "isCorrect": false }
+      ],
+      "correctAnswers": ["Đã xử lý xong, không truyền tiếp"]
+    }
+  ],
+  "Quiz: Remotes Data Storage": [
+    {
+      "question": "Với hệ thống/ứng dụng sử dụng Remote Data Systems, thành phần nào sẽ kết nối trực tiếp với nơi lưu trữ dữ liệu (Remote Database/Remote Storage)?",
+      "type": "single",
+      "options": [
+        { "text": "Application Server", "isCorrect": false },
+        { "text": "API", "isCorrect": false },
+        { "text": "API Server", "isCorrect": true },
+        { "text": "Application Client", "isCorrect": false }
+      ],
+      "correctAnswers": ["API Server"]
+    },
+    {
+      "question": "Có bao nhiêu loại API được phân loại theo phạm vi hoạt động?",
+      "type": "single",
+      "options": [
+        { "text": "2", "isCorrect": false },
+        { "text": "3", "isCorrect": true },
+        { "text": "4", "isCorrect": false },
+        { "text": "5", "isCorrect": false }
+      ],
+      "correctAnswers": ["3"]
+    },
+    {
+      "question": "REST API là gì?",
+      "type": "single",
+      "options": [
+        {
+          "text": "Một giao diện đồ họa cho người dùng Android",
+          "isCorrect": false
+        },
+        {
+          "text": "Một giao thức giúp ứng dụng Android truy cập trực tiếp vào cơ sở dữ liệu",
+          "isCorrect": false
+        },
+        {
+          "text": "Một kiến trúc cho phép client và server trao đổi dữ liệu thông qua giao thức HTTP",
+          "isCorrect": true
+        },
+        {
+          "text": "Một loại cơ sở dữ liệu phi quan hệ (NoSQL)",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswers": [
+        "Một kiến trúc cho phép client và server trao đổi dữ liệu thông qua giao thức HTTP"
+      ]
+    },
+    {
+      "question": "Trong REST API, phương thức GET được sử dụng với mục đích gì?",
+      "type": "single",
+      "options": [
+        { "text": "Gửi dữ liệu mới lên máy chủ", "isCorrect": false },
+        { "text": "Lấy dữ liệu từ máy chủ về client", "isCorrect": true },
+        {
+          "text": "Cập nhật thông tin đã có trên máy chủ",
+          "isCorrect": false
+        },
+        { "text": "Xóa một tài nguyên trên máy chủ", "isCorrect": false }
+      ],
+      "correctAnswers": ["Lấy dữ liệu từ máy chủ về client"]
+    },
+    {
+      "question": "Mã trạng thái 200 OK trong REST API có ý nghĩa gì?",
+      "type": "single",
+      "options": [
+        {
+          "text": "Máy chủ đã nhận yêu cầu nhưng chưa xử lý",
+          "isCorrect": false
+        },
+        {
+          "text": "Yêu cầu được thực hiện thành công và có phản hồi dữ liệu từ server",
+          "isCorrect": true
+        },
+        { "text": "Tài nguyên yêu cầu không tồn tại", "isCorrect": false },
+        { "text": "Yêu cầu bị lỗi do định dạng sai", "isCorrect": false }
+      ],
+      "correctAnswers": [
+        "Yêu cầu được thực hiện thành công và có phản hồi dữ liệu từ server"
+      ]
+    },
+    {
+      "question": "Điểm khác biệt chính giữa REST API và GraphQL là gì?",
+      "type": "single",
+      "options": [
+        { "text": "GraphQL có nhiều endpoint hơn REST", "isCorrect": false },
+        {
+          "text": "GraphQL cho phép client tự định nghĩa dữ liệu cần lấy",
+          "isCorrect": true
+        },
+        {
+          "text": "REST luôn trả ít dữ liệu hơn GraphQL",
+          "isCorrect": false
+        },
+        {
+          "text": "REST hỗ trợ WebSocket còn GraphQL thì không",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswers": [
+        "GraphQL cho phép client tự định nghĩa dữ liệu cần lấy"
+      ]
+    },
+    {
+      "question": "Firebase thuộc mô hình dịch vụ nào sau đây?",
+      "type": "single",
+      "options": [
+        { "text": "IaaS", "isCorrect": false },
+        { "text": "PaaS", "isCorrect": false },
+        { "text": "BaaS", "isCorrect": true },
+        { "text": "SaaS", "isCorrect": false }
+      ],
+      "correctAnswers": ["BaaS"]
+    },
+    {
+      "question": "Dịch vụ nào của Firebase hỗ trợ đồng bộ dữ liệu theo thời gian thực (Realtime) giữa các client?",
+      "type": "single",
+      "options": [
+        { "text": "Cloud Storage", "isCorrect": false },
+        { "text": "Authentication", "isCorrect": false },
+        { "text": "Realtime Database", "isCorrect": true },
+        { "text": "Cloud Hosting", "isCorrect": false }
+      ],
+      "correctAnswers": ["Realtime Database"]
+    },
+    {
+      "question": "Với ứng dụng REST/JSON hiện đại, lựa chọn mặc định nên là:",
+      "type": "single",
+      "options": [
+        { "text": "Volley", "isCorrect": false },
+        { "text": "OkHttp thuần", "isCorrect": false },
+        {
+          "text": "Retrofit + OkHttp + converter (Moshi/kotlinx.serialization)",
+          "isCorrect": true
+        },
+        { "text": "Tự viết HTTP client", "isCorrect": false }
+      ],
+      "correctAnswers": [
+        "Retrofit + OkHttp + converter (Moshi/kotlinx.serialization)"
+      ]
+    },
+    {
+      "question": "Repository KHÔNG làm việc nào sau đây?",
+      "type": "single",
+      "options": [
+        { "text": "Map Domain ↔ DTO theo hợp đồng API", "isCorrect": false },
+        {
+          "text": "Quyết định chọn Retrofit/OkHttp/Volley để gửi request",
+          "isCorrect": false
+        },
+        {
+          "text": "Render UIState trực tiếp lên màn hình",
+          "isCorrect": true
+        },
+        {
+          "text": "Chuẩn hoá lỗi trước khi trả về tầng trên",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswers": ["Render UIState trực tiếp lên màn hình"]
+    },
+    {
+      "question": "Trường hợp nào ưu tiên dùng OkHttp trực tiếp?",
+      "type": "single",
+      "options": [
+        {
+          "text": "Ứng dụng nhẹ, nhiều ảnh, ít endpoint",
+          "isCorrect": false
+        },
+        {
+          "text": "WebSocket/streaming file lớn/SSL pinning tinh vi",
+          "isCorrect": true
+        },
+        { "text": "CRUD REST quy củ cần type-safety", "isCorrect": false },
+        { "text": "Dự án prototype cần chạy nhanh", "isCorrect": false }
+      ],
+      "correctAnswers": ["WebSocket/streaming file lớn/SSL pinning tinh vi"]
+    },
+    {
+      "question": "Ứng dụng Android có nên lưu trữ khóa bí mật (API key, secret key, mật khẩu database) trực tiếp trong mã nguồn không?",
+      "type": "single",
+      "options": [
+        { "text": "Có, để app kết nối nhanh hơn", "isCorrect": false },
+        {
+          "text": "Không, vì file APK có thể bị giải mã và lộ thông tin",
+          "isCorrect": true
+        },
+        { "text": "Có thể, nếu app không quan trọng", "isCorrect": false },
+        {
+          "text": "Chỉ cần đặt trong SharedPreferences là an toàn",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswers": ["Không, vì file APK có thể bị giải mã và lộ thông tin"]
+    },
+    {
+      "question": "Tại sao Android bắt buộc phải dùng giao thức HTTPS thay vì HTTP để kết nối API bên ngoài?",
+      "type": "single",
+      "options": [
+        { "text": "HTTPS giúp truyền dữ liệu nhanh hơn", "isCorrect": false },
+        {
+          "text": "HTTPS giúp mã hóa dữ liệu, tránh bị nghe lén hoặc tấn công MITM",
+          "isCorrect": true
+        },
+        {
+          "text": "HTTP không hoạt động được với các server hiện nay",
+          "isCorrect": false
+        },
+        {
+          "text": "HTTPS giúp app trông chuyên nghiệp hơn",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswers": [
+        "HTTPS giúp mã hóa dữ liệu, tránh bị nghe lén hoặc tấn công MITM"
+      ]
+    },
+    {
+      "question": "Cơ chế Bearer Token (JWT) giúp tăng bảo mật cho ứng dụng bằng cách nào?",
+      "type": "single",
+      "options": [
+        {
+          "text": "Token chỉ tồn tại trong thời gian ngắn, giảm nguy cơ bị lộ",
+          "isCorrect": true
+        },
+        { "text": "Token lưu luôn trong mã nguồn app", "isCorrect": false },
+        {
+          "text": "Token có thể dùng lại nhiều lần vô thời hạn",
+          "isCorrect": false
+        },
+        {
+          "text": "Token giúp truy cập trực tiếp database",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswers": [
+        "Token chỉ tồn tại trong thời gian ngắn, giảm nguy cơ bị lộ"
+      ]
+    },
+    {
+      "question": "Tại sao URL dùng http://10.0.2.2:3000 trên emulator?",
+      "type": "single",
+      "options": [
+        {
+          "text": "10.0.2.2 là “cửa” để emulator truy cập localhost của máy host.",
+          "isCorrect": true
+        },
+        {
+          "text": "Vì Genymotion mặc định dùng 10.0.2.2.",
+          "isCorrect": false
+        },
+        {
+          "text": "Vì đó là loopback của chính emulator (127.0.0.1).",
+          "isCorrect": false
+        },
+        { "text": "Để né CORS.", "isCorrect": false }
+      ],
+      "correctAnswers": [
+        "10.0.2.2 là “cửa” để emulator truy cập localhost của máy host."
+      ]
+    },
+    {
+      "question": "Vì sao nên lưu User/Profile ở PostgreSQL qua API (không để Firestore)?",
+      "type": "single",
+      "options": [
+        {
+          "text": "Để có ACID, ràng buộc UNIQUE/FOREIGN KEY, transaction; JOIN/aggregate cho admin; migration/audit/RBAC tập trung ở backend.",
+          "isCorrect": true
+        },
+        { "text": "Vì Firestore không có realtime.", "isCorrect": false },
+        {
+          "text": "Vì PostgreSQL miễn phí còn Firestore luôn trả phí.",
+          "isCorrect": false
+        },
+        {
+          "text": "Vì Firestore không hoạt động ở Việt Nam.",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswers": [
+        "Để có ACID, ràng buộc UNIQUE/FOREIGN KEY, transaction; JOIN/aggregate cho admin; migration/audit/RBAC tập trung ở backend."
+      ]
+    }
+  ],
+  "Quiz: Android Studio & Kotlin": [
+    {
+      "question": "Trong phát triển Android, đâu là sự khác biệt chính giữa JAVA và KOTLIN?",
+      "type": "single",
+      "options": [
+        {
+          "text": "Java hỗ trợ null-safety chặt chẽ, còn Kotlin thì không",
+          "isCorrect": false
+        },
+        {
+          "text": "Kotlin: ngắn gọn, null-safety, hàm tốt, Java, dài, dễ lỗi NullPointerException",
+          "isCorrect": true
+        },
+        {
+          "text": "Kotlin chạy trực tiếp trên hệ điều hành, còn Java chạy trên JVM",
+          "isCorrect": false
+        },
+        {
+          "text": "Kotlin không thể sử dụng thư viện Java, còn Java có thể gọi Kotlin",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswers": [
+        "Kotlin: ngắn gọn, null-safety, hàm tốt, Java, dài, dễ lỗi NullPointerException"
+      ]
+    },
+    {
+      "question": "Android được xây dựng dựa trên nhân hệ điều hành nào?",
+      "type": "single",
+      "options": [
+        { "text": "Windows", "isCorrect": false },
+        { "text": "Linux", "isCorrect": true },
+        { "text": "macOS", "isCorrect": false },
+        { "text": "Unix", "isCorrect": false }
+      ],
+      "correctAnswers": ["Linux"]
+    },
+    {
+      "question": "Trong ứng dụng Android, activity có vai trò gì?",
+      "type": "single",
+      "options": [
+        {
+          "text": "Chạy ngầm để thực hiện các hoạt động",
+          "isCorrect": false
+        },
+        { "text": "Quản lý dữ liệu ứng dụng", "isCorrect": false },
+        {
+          "text": "Giúp người dùng tương tác trực tiếp với ứng dụng",
+          "isCorrect": true
+        },
+        {
+          "text": "Cho phép một hệ thống phân phối các sự kiện ứng dụng",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswers": ["Giúp người dùng tương tác trực tiếp với ứng dụng"]
+    },
+    {
+      "question": "Các resource dùng chung như chuỗi/màu/thêm thường nằm ở đâu?",
+      "type": "single",
+      "options": [
+        { "text": "Res/xml/", "isCorrect": false },
+        { "text": "Res/drawable/", "isCorrect": false },
+        { "text": "Res/raw/", "isCorrect": false },
+        { "text": "Res/value/", "isCorrect": true }
+      ],
+      "correctAnswers": ["Res/value/"]
+    },
+    {
+      "question": "Một ứng dụng (vd Facebook) khi người dùng chụp ảnh đăng bài sẽ sử dụng thứ tự các lớp nào?",
+      "type": "single",
+      "options": [
+        {
+          "text": "Applications -> Appication Framework -> Libraries -> Linux Kernel",
+          "isCorrect": false
+        },
+        {
+          "text": "Libraries ->  Appication Framework -> Applications -> Linux Kernel",
+          "isCorrect": true
+        },
+        {
+          "text": "Appication Framework -> Linux Kernel  -> Libraries -> Applications",
+          "isCorrect": false
+        },
+        {
+          "text": "Applications -> Libraries -> Appication Framework -> Linux Kernel",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswers": [
+        "Libraries ->  Appication Framework -> Applications -> Linux Kernel"
+      ]
+    },
+    {
+      "question": "Nếu không cài SDK, android studio sẽ thiếu khả năng nào?",
+      "type": "single",
+      "options": [
+        { "text": "Quản lí tập tin và thư mục", "isCorrect": false },
+        { "text": "Thiết kế giao diện", "isCorrect": false },
+        { "text": "Chạy thiết bị ảo", "isCorrect": true },
+        { "text": "Biên dịch thành một ứng dụng", "isCorrect": false }
+      ],
+      "correctAnswers": ["Chạy thiết bị ảo"]
+    },
+    {
+      "question": "Android Studio sử dụng hệ thống build nào?",
+      "type": "single",
+      "options": [
+        { "text": "Maven", "isCorrect": false },
+        { "text": "Ant", "isCorrect": false },
+        { "text": "Gradle", "isCorrect": true },
+        { "text": "Makefile", "isCorrect": false }
+      ],
+      "correctAnswers": ["Gradle"]
+    },
+    {
+      "question": "Lập trình viên Android chủ yếu làm việc với tầng nào?",
+      "type": "single",
+      "options": [
+        { "text": "Linux Kernel", "isCorrect": false },
+        { "text": "Application Framework", "isCorrect": true },
+        { "text": "Libraries & Android Runtime", "isCorrect": false },
+        { "text": "Application", "isCorrect": false }
+      ],
+      "correctAnswers": ["Application Framework"]
+    },
+    {
+      "question": "Android Studio có công cụ nào để hỗ trợ thiết kế giao diện trực quan?",
+      "type": "single",
+      "options": [
+        { "text": "Eclipse GUI Designer", "isCorrect": false },
+        { "text": "Layoiut Editer (UI designer)", "isCorrect": true },
+        { "text": "Visual Studio Form Designer", "isCorrect": false },
+        { "text": "NetBeans Window Builder", "isCorrect": false }
+      ],
+      "correctAnswers": ["Layoiut Editer (UI designer)"]
+    },
+    {
+      "question": "Thành phần phụ trợ kết nối giữa components không thuộc 4 thành phần chính là?",
+      "type": "single",
+      "options": [
+        { "text": "Activity", "isCorrect": false },
+        { "text": "Service", "isCorrect": false },
+        { "text": "Intent", "isCorrect": true },
+        { "text": "Content Provider", "isCorrect": false }
+      ],
+      "correctAnswers": ["Intent"]
+    },
+    {
+      "question": "Service trong Android dùng để:",
+      "type": "single",
+      "options": [
+        { "text": "Xử lý giao diện", "isCorrect": false },
+        { "text": "Lưu trữ dữ liệu", "isCorrect": false },
+        { "text": "Chia sẻ dữ liệu", "isCorrect": false },
+        { "text": "Chạy tác vụ nền", "isCorrect": true }
+      ],
+      "correctAnswers": ["Chạy tác vụ nền"]
+    },
+    {
+      "question": "Intent trong Android giúp làm gì?",
+      "type": "single",
+      "options": [
+        { "text": "Lưu dữ liệu tạm thời", "isCorrect": false },
+        {
+          "text": "Khởi chạy Activity/Service hoặc gửi broadcast",
+          "isCorrect": true
+        },
+        { "text": "Tạo giao diện người dùng", "isCorrect": false },
+        { "text": "Tăng hiệu năng ứng dụng", "isCorrect": false }
+      ],
+      "correctAnswers": ["Khởi chạy Activity/Service hoặc gửi broadcast"]
+    },
+    {
+      "question": "Ưu điểm chính khiến Android Studio được ưa chuộng hơn Eclipse?",
+      "type": "single",
+      "options": [
+        { "text": "Hỗ trợ Gradle build system mạnh mẽ", "isCorrect": true },
+        { "text": "Nhẹ hơn Eclipse", "isCorrect": false },
+        {
+          "text": "Chạy được trên mọi hệ điều hành di động",
+          "isCorrect": false
+        },
+        { "text": "Không cần cài đặt SDK", "isCorrect": false }
+      ],
+      "correctAnswers": ["Hỗ trợ Gradle build system mạnh mẽ"]
+    },
+    {
+      "question": "Android sử dụng mô hình bảo mật dựa trên:",
+      "type": "single",
+      "options": [
+        { "text": "User Permission và mã hóa", "isCorrect": false },
+        {
+          "text": "Linux user-based + Sandbox + Permission",
+          "isCorrect": true
+        },
+        { "text": "Firewall tích hợp", "isCorrect": false },
+        { "text": "Chứng chỉ SSL", "isCorrect": false }
+      ],
+      "correctAnswers": ["Linux user-based + Sandbox + Permission"]
+    },
+    {
+      "question": "Kotlin hỗ trợ null-safety giúp:",
+      "type": "single",
+      "options": [
+        { "text": "Ứng dụng chạy nhanh hơn", "isCorrect": false },
+        { "text": "Giảm lỗi NullPointerException", "isCorrect": true },
+        { "text": "Tương thích với Java", "isCorrect": false },
+        { "text": "Tăng dung lượng ứng dụng", "isCorrect": false }
+      ],
+      "correctAnswers": ["Giảm lỗi NullPointerException"]
+    }
+  ],
+  "Quiz: Webservice": [
+    {
+      "question": "Web service là gì?",
+      "type": "single",
+      "options": [
+        {
+          "text": "Một loại cơ sở dữ liệu lưu trữ dữ liệu trên thiết bị di động",
+          "isCorrect": false
+        },
+        {
+          "text": "Tập hợp các giao thức và tiêu chuẩn mở để trao đổi dữ liệu giữa các ứng dụng hoặc hệ thống",
+          "isCorrect": true
+        },
+        {
+          "text": "Ứng dụng chỉ chạy trên nền tảng Android",
+          "isCorrect": false
+        },
+        {
+          "text": "Giao diện người dùng của ứng dụng di động",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswers": [
+        "Tập hợp các giao thức và tiêu chuẩn mở để trao đổi dữ liệu giữa các ứng dụng hoặc hệ thống"
+      ]
+    },
+    {
+      "question": "Trong nền tảng của web service, XML và HTTP có vai trò gì?",
+      "type": "single",
+      "options": [
+        { "text": "Là công cụ để thiết kế giao diện", "isCorrect": false },
+        {
+          "text": "Là nền tảng cơ bản cho việc truyền và xử lý dữ liệu giữa client – server",
+          "isCorrect": true
+        },
+        {
+          "text": "Là cơ sở dữ liệu lưu trữ dữ liệu người dùng",
+          "isCorrect": false
+        },
+        {
+          "text": "Là ngôn ngữ lập trình chính cho ứng dụng",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswers": [
+        "Là nền tảng cơ bản cho việc truyền và xử lý dữ liệu giữa client – server"
+      ]
+    },
+    {
+      "question": "WSDL là viết tắt của cụm từ nào?",
+      "type": "single",
+      "options": [
+        { "text": "Web Server Data Language", "isCorrect": false },
+        { "text": "Web Service Description Language", "isCorrect": true },
+        { "text": "Web System Definition Language", "isCorrect": false },
+        { "text": "Web Standard Data List", "isCorrect": false }
+      ],
+      "correctAnswers": ["Web Service Description Language"]
+    },
+    {
+      "question": "Trong bộ ba SOAP – WSDL – UDDI, UDDI có vai trò giống với điều nào sau đây?",
+      "type": "single",
+      "options": [
+        {
+          "text": "“Danh bạ” giúp đăng ký và tìm kiếm các dịch vụ web",
+          "isCorrect": true
+        },
+        {
+          "text": "“Thư viện” chứa mã nguồn của dịch vụ web",
+          "isCorrect": false
+        },
+        {
+          "text": "“Máy chủ” lưu trữ dữ liệu phản hồi từ SOAP",
+          "isCorrect": false
+        },
+        {
+          "text": "“Trình biên dịch” chuyển đổi XML sang JSON",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswers": ["“Danh bạ” giúp đăng ký và tìm kiếm các dịch vụ web"]
+    },
+    {
+      "question": "Một thông điệp SOAP (SOAP message) luôn bắt đầu bằng phần tử nào?",
+      "type": "single",
+      "options": [
+        { "text": "soap:Body", "isCorrect": false },
+        { "text": "soap:Envelope", "isCorrect": true },
+        { "text": "soap:Header", "isCorrect": false },
+        { "text": "soap:Request", "isCorrect": false }
+      ],
+      "correctAnswers": ["soap:Envelope"]
+    },
+    {
+      "question": "Khi một ứng dụng di động muốn sử dụng Web Service từ bên thứ ba, file WSDL được tạo ra bởi ai?",
+      "type": "single",
+      "options": [
+        { "text": "Lập trình viên phía client", "isCorrect": false },
+        {
+          "text": "Hệ thống server của bên cung cấp dịch vụ",
+          "isCorrect": true
+        },
+        { "text": "Trình duyệt khi gửi yêu cầu HTTP", "isCorrect": false },
+        {
+          "text": "Người dùng nhập thủ công khi chạy ứng dụng",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswers": ["Hệ thống server của bên cung cấp dịch vụ"]
+    },
+    {
+      "question": "Thành phần nào trong Web Service có vai trò công bố và tìm kiếm thông tin dịch vụ?",
+      "type": "single",
+      "options": [
+        { "text": "WSDL", "isCorrect": false },
+        { "text": "SOAP", "isCorrect": false },
+        { "text": "UDDI service registry", "isCorrect": true },
+        { "text": "HTTP Request", "isCorrect": false }
+      ],
+      "correctAnswers": ["UDDI service registry"]
+    },
+    {
+      "question": "Tài liệu WSDL có nhiệm vụ gì trong Web Service?",
+      "type": "single",
+      "options": [
+        { "text": "Lưu dữ liệu phản hồi từ Server", "isCorrect": false },
+        {
+          "text": "Mô tả cách thức liên lạc và định nghĩa các hàm trong Web Service",
+          "isCorrect": true
+        },
+        {
+          "text": "Lưu trữ thông tin người dùng của ứng dụng",
+          "isCorrect": false
+        },
+        { "text": "Quản lý kết nối mạng giữa các Client", "isCorrect": false }
+      ],
+      "correctAnswers": [
+        "Mô tả cách thức liên lạc và định nghĩa các hàm trong Web Service"
+      ]
+    },
+    {
+      "question": "Mối quan hệ giữa SOAP, WSDL và XML trong Web Service là gì?",
+      "type": "single",
+      "options": [
+        {
+          "text": "SOAP gửi dữ liệu, WSDL định nghĩa giao tiếp, và XML định dạng nội dung trao đổi",
+          "isCorrect": true
+        },
+        {
+          "text": "SOAP định nghĩa giao tiếp, XML gửi dữ liệu, WSDL là phản hồi",
+          "isCorrect": false
+        },
+        {
+          "text": "XML chứa code Java, SOAP và WSDL chỉ là tên gọi khác của HTTP",
+          "isCorrect": false
+        },
+        { "text": "Cả ba đều là các kiểu giao thức mạng", "isCorrect": false }
+      ],
+      "correctAnswers": [
+        "SOAP gửi dữ liệu, WSDL định nghĩa giao tiếp, và XML định dạng nội dung trao đổi"
+      ]
+    },
+    {
+      "question": "SOAP API là gì?",
+      "type": "single",
+      "options": [
+        {
+          "text": "Một giao thức web service dựa trên XML",
+          "isCorrect": true
+        },
+        {
+          "text": "Một giao thức mạng dành cho các ứng dụng di động",
+          "isCorrect": false
+        },
+        { "text": "Một giao thức kết nối cơ sở dữ liệu", "isCorrect": false },
+        { "text": "Một công cụ giúp tạo API REST", "isCorrect": false }
+      ],
+      "correctAnswers": ["Một giao thức web service dựa trên XML"]
+    },
+    {
+      "question": "REST sử dụng giao thức nào cho các thao tác CRUD (Create/Read/Update/Delete)?",
+      "type": "single",
+      "options": [
+        { "text": "SOAP", "isCorrect": false },
+        { "text": "FTP", "isCorrect": false },
+        { "text": "SMTP", "isCorrect": false },
+        { "text": "HTTP", "isCorrect": true }
+      ],
+      "correctAnswers": ["HTTP"]
+    },
+    {
+      "question": "RESTful API có đặc điểm nào sau đây?",
+      "type": "single",
+      "options": [
+        { "text": "Stateless (Không trạng thái)", "isCorrect": true },
+        { "text": "Chỉ hỗ trợ XML", "isCorrect": false },
+        { "text": "Yêu cầu sử dụng WSDL", "isCorrect": false },
+        { "text": "Không hỗ trợ JSON", "isCorrect": false }
+      ],
+      "correctAnswers": ["Stateless (Không trạng thái)"]
+    },
+    {
+      "question": "Điểm khác biệt chính giữa REST và SOAP là gì?",
+      "type": "single",
+      "options": [
+        {
+          "text": "SOAP dựa trên kiến trúc tài nguyên HTTP còn REST là giao thức protocol XML",
+          "isCorrect": false
+        },
+        {
+          "text": "REST là kiến trúc dựa trên tài nguyên, SOAP là giao thức dựa trên thông điệp",
+          "isCorrect": true
+        },
+        {
+          "text": "REST chỉ dùng XML còn SOAP dùng JSON",
+          "isCorrect": false
+        },
+        {
+          "text": "SOAP không hỗ trợ bảo mật còn REST có WS-Security",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswers": [
+        "REST là kiến trúc dựa trên tài nguyên, SOAP là giao thức dựa trên thông điệp"
+      ]
+    },
+    {
+      "question": "Trong trường hợp nào nên sử dụng SOAP thay vì REST?",
+      "type": "single",
+      "options": [
+        {
+          "text": "Ứng dụng chia sẻ ảnh trên mạng xã hội, chia sẻ bài viết",
+          "isCorrect": false
+        },
+        { "text": "Hệ thống đặt món ăn qua API", "isCorrect": false },
+        {
+          "text": "Giao dịch chuyển tiền ngân hàng cần đảm bảo tính toàn vẹn và bảo mật cao",
+          "isCorrect": true
+        },
+        {
+          "text": "Ứng dụng hiển thị thời tiết đơn giản, ứng dụng đọc báo",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswers": [
+        "Giao dịch chuyển tiền ngân hàng cần đảm bảo tính toàn vẹn và bảo mật cao"
+      ]
+    },
+    {
+      "question": "Vì sao SOAP ít được chọn cho ứng dụng Android hơn REST?",
+      "type": "single",
+      "options": [
+        { "text": "Vì REST bắt buộc dùng FTP", "isCorrect": false },
+        {
+          "text": "Vì REST sử dụng JSON, nhẹ, dễ tích hợp, truyền nhanh",
+          "isCorrect": true
+        },
+        {
+          "text": "Vì REST có WS-AtomicTransaction đảm bảo giao dịch ACID",
+          "isCorrect": false
+        },
+        {
+          "text": "Vì REST không cần Internet để hoạt động",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswers": ["Vì REST sử dụng JSON, nhẹ, dễ tích hợp, truyền nhanh"]
+    }
+  ],
+  "Quiz: JETPACK COMPOSE & BROADCAST REICEIVER": [
+    {
+      "question": "Trong Jetpack Compose, NavHost có vai trò chính là gì?",
+      "type": "single",
+      "options": [
+        { "text": "Lưu trữ dữ liệu người dùng", "isCorrect": false },
+        {
+          "text": "Xác định các route (màn hình) và điều hướng giữa chúng",
+          "isCorrect": true
+        },
+        {
+          "text": "Tạo giao diện thanh điều hướng (BottomBar)",
+          "isCorrect": false
+        },
+        { "text": "Giám sát vòng đời ViewModel", "isCorrect": false }
+      ],
+      "correctAnswers": [
+        "Xác định các route (màn hình) và điều hướng giữa chúng"
+      ]
+    },
+    {
+      "question": "Khi sử dụng navController.navigate(\"profile/$userId\"), tham số $userId được truyền bằng cách nào?",
+      "type": "single",
+      "options": [
+        { "text": "Bằng SavedStateHandle", "isCorrect": false },
+        { "text": "Qua deep link", "isCorrect": false },
+        { "text": "Qua route string dưới dạng tham số", "isCorrect": true },
+        { "text": "Qua Intent extras", "isCorrect": false }
+      ],
+      "correctAnswers": ["Qua route string dưới dạng tham số"]
+    },
+    {
+      "question": "Lệnh nào được dùng để chuyển sang màn hình khác trong Navigation Compose?",
+      "type": "single",
+      "options": [
+        { "text": "startActivity()", "isCorrect": false },
+        { "text": "navController.goTo()", "isCorrect": false },
+        {
+          "text": "navController.navigate(\"routeName\")",
+          "isCorrect": true
+        },
+        { "text": "openScreen(\"routeName\")", "isCorrect": false }
+      ],
+      "correctAnswers": ["navController.navigate(\"routeName\")"]
+    },
+    {
+      "question": "Deep Link trong Navigation Compose giúp:",
+      "type": "single",
+      "options": [
+        {
+          "text": "Liên kết nhiều ViewModel lại với nhau",
+          "isCorrect": false
+        },
+        {
+          "text": "Tạo đường dẫn URL để mở app hoặc một màn hình cụ thể trong app",
+          "isCorrect": true
+        },
+        { "text": "Truyền dữ liệu giữa hai Fragment", "isCorrect": false },
+        { "text": "Đóng tất cả các màn hình đang mở", "isCorrect": false }
+      ],
+      "correctAnswers": [
+        "Tạo đường dẫn URL để mở app hoặc một màn hình cụ thể trong app"
+      ]
+    },
+    {
+      "question": "Khi nào nên dùng LocalBroadcastReceiver thay vì BroadcastReceiver thông thường?",
+      "type": "single",
+      "options": [
+        {
+          "text": "Khi muốn gửi broadcast đến các ứng dụng khác.",
+          "isCorrect": false
+        },
+        {
+          "text": "Khi muốn gửi broadcast chỉ trong phạm vi ứng dụng của mình.",
+          "isCorrect": true
+        },
+        {
+          "text": "Khi muốn gửi broadcast qua Internet.",
+          "isCorrect": false
+        },
+        {
+          "text": "Khi muốn broadcast tồn tại lâu dài kể cả sau khi tắt app.",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswers": [
+        "Khi muốn gửi broadcast chỉ trong phạm vi ứng dụng của mình."
+      ]
+    },
+    {
+      "question": "Nếu có nhiều BroadcastReceiver cùng đăng ký nhận cùng một Intent action, thì broadcast sẽ được xử lý như thế nào?",
+      "type": "single",
+      "options": [
+        { "text": "Theo thứ tự ngẫu nhiên.", "isCorrect": false },
+        { "text": "Theo thứ tự đăng ký trong code.", "isCorrect": false },
+        {
+          "text": "Theo priority (độ ưu tiên) của mỗi receiver.",
+          "isCorrect": true
+        },
+        {
+          "text": "Theo thứ tự alphabet của tên receiver.",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswers": ["Theo priority (độ ưu tiên) của mỗi receiver."]
+    },
+    {
+      "question": "Điều nào đúng khi đăng ký BroadcastReceiver trong file AndroidManifest.xml?",
+      "type": "single",
+      "options": [
+        {
+          "text": "Receiver chỉ hoạt động khi ứng dụng đang chạy.",
+          "isCorrect": false
+        },
+        {
+          "text": "Receiver có thể nhận broadcast ngay cả khi ứng dụng chưa khởi động.",
+          "isCorrect": true
+        },
+        {
+          "text": "Receiver chỉ hoạt động nếu được đăng ký bằng code trong Activity.",
+          "isCorrect": false
+        },
+        {
+          "text": "Receiver cần phải dùng LocalBroadcastManager để hoạt động.",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswers": [
+        "Receiver có thể nhận broadcast ngay cả khi ứng dụng chưa khởi động."
+      ]
+    },
+    {
+      "question": "Khi đăng ký BroadcastReceiver trong file Java code, nếu không gọi unregisterReceiver() khi không còn sử dụng nữa thì sẽ gây ra hậu quả gì?",
+      "type": "single",
+      "options": [
+        {
+          "text": "Ứng dụng chạy nhanh hơn vì hệ thống vẫn giữ receiver hoạt động.",
+          "isCorrect": false
+        },
+        {
+          "text": "Không ảnh hưởng gì vì Android tự giải phóng bộ nhớ khi Activity bị hủy.",
+          "isCorrect": false
+        },
+        {
+          "text": "Gây ra memory leak do hệ thống vẫn giữ tham chiếu đến BroadcastReceiver và Activity.",
+          "isCorrect": true
+        },
+        {
+          "text": "Chỉ đơn giản làm mất tác dụng của receiver chứ không gây lỗi.",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswers": [
+        "Gây ra memory leak do hệ thống vẫn giữ tham chiếu đến BroadcastReceiver và Activity."
+      ]
+    },
+    {
+      "question": "Mục đích chính của việc sử dụng \"Shared ViewModel\" trong Jetpack Compose là gì?",
+      "type": "single",
+      "options": [
+        {
+          "text": "Để tự động lưu trữ dữ liệu ViewModel vào SharedPreferences hoặc cơ sở dữ liệu.",
+          "isCorrect": false
+        },
+        {
+          "text": "Để chia sẻ dữ liệu (state) và logic nghiệp vụ giữa nhiều Composable (màn hình) khác nhau trong cùng một luồng điều hướng hoặc Activity.",
+          "isCorrect": true
+        },
+        {
+          "text": "Để tăng tốc độ biên dịch của ứng dụng.",
+          "isCorrect": false
+        },
+        {
+          "text": "Để thay thế hoàn toàn cho việc sử dụng remember { mutableStateOf(...) }.",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswers": [
+        "Để chia sẻ dữ liệu (state) và logic nghiệp vụ giữa nhiều Composable (màn hình) khác nhau trong cùng một luồng điều hướng hoặc Activity."
+      ]
+    },
+    {
+      "question": "Bạn muốn tạo một hoạt ảnh (animation) thay đổi độ trong suốt (alpha) của một Composable. Để tối ưu nhất bạn nên dùng Modifier nào?",
+      "type": "single",
+      "options": [
+        { "text": "Modifier.size(...)", "isCorrect": false },
+        { "text": "Modifier.padding(...)", "isCorrect": false },
+        {
+          "text": "Modifier.graphicsLayer { alpha = myAlpha }",
+          "isCorrect": true
+        },
+        { "text": "Modifier.background(...)", "isCorrect": false }
+      ],
+      "correctAnswers": ["Modifier.graphicsLayer { alpha = myAlpha }"]
+    },
+    {
+      "question": "Để giúp LazyColumn hoạt động hiệu quả nhất khi bạn xóa một item ở giữa danh sách (ví dụ xóa Task B), bạn bắt buộc phải cung cấp gì cho mỗi item?",
+      "type": "single",
+      "options": [
+        { "text": "Một Modifier.padding.", "isCorrect": false },
+        {
+          "text": "Một key (khóa) duy nhất cho mỗi item (ví dụ: key = { item.id })",
+          "isCorrect": true
+        },
+        { "text": "Một Modifier.graphicsLayer.", "isCorrect": false },
+        { "text": "Một kiểu dữ liệu ImmutableList.", "isCorrect": false }
+      ],
+      "correctAnswers": [
+        "Một key (khóa) duy nhất cho mỗi item (ví dụ: key = { item.id })"
+      ]
+    },
+    {
+      "question": "Để giúp Compose \"bỏ qua\" (skip) việc recompose một Composable, bạn nên ưu tiên sử dụng kiểu dữ liệu nào cho các tham số (parameters) của nó?",
+      "type": "single",
+      "options": [
+        { "text": "List hoặc ArrayList", "isCorrect": false },
+        {
+          "text": "ImmutableList hoặc các kiểu data class chỉ chứa val.",
+          "isCorrect": true
+        },
+        { "text": "Map hoặc HashMap", "isCorrect": false },
+        {
+          "text": "Bất kỳ kiểu dữ liệu nào, miễn là dùng var.",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswers": ["ImmutableList hoặc các kiểu data class chỉ chứa val."]
+    },
+    {
+      "question": "Đoạn code nào sau đây KHÔNG hợp lệ trong LazyColumn?",
+      "type": "single",
+      "options": [
+        {
+          "text": "LazyColumn {\n    items(10) { index -> Text(\"Item $index\") }\n}",
+          "isCorrect": false
+        },
+        {
+          "text": "LazyColumn {\n    item { Text(\"Header\") }\n}",
+          "isCorrect": false
+        },
+        {
+          "text": "LazyColumn {\n    item(0) { Text(\"Item 0\") }\n}",
+          "isCorrect": true
+        },
+        {
+          "text": "LazyColumn(contentPadding = PaddingValues(16.dp)) { }",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswers": ["LazyColumn {\n    item(0) { Text(\"Item 0\") }\n}"]
+    },
+    {
+      "question": "Khi thêm stickyHeader { ... } trong LazyColumn, phần tử đó:",
+      "type": "single",
+      "options": [
+        { "text": "Luôn dính ở đầu danh sách", "isCorrect": false },
+        {
+          "text": "Dính tạm thời cho tới khi header khác xuất hiện",
+          "isCorrect": true
+        },
+        { "text": "Chỉ hiển thị khi cuộn xuống", "isCorrect": false },
+        { "text": "Nằm trong AppBar", "isCorrect": false }
+      ],
+      "correctAnswers": ["Dính tạm thời cho tới khi header khác xuất hiện"]
+    },
+    {
+      "question": "Câu nào sau đây mô tả đúng nhất về “lazy” trong LazyColumn?",
+      "type": "single",
+      "options": [
+        {
+          "text": "Các item được tạo khi cuộn đến vùng hiển thị",
+          "isCorrect": true
+        },
+        {
+          "text": "Tất cả item được tạo trước nhưng chỉ render dần",
+          "isCorrect": false
+        },
+        {
+          "text": "Dữ liệu được cache trước khi hiển thị",
+          "isCorrect": false
+        },
+        { "text": "LazyColumn lưu item trong bộ nhớ tạm", "isCorrect": false }
+      ],
+      "correctAnswers": ["Các item được tạo khi cuộn đến vùng hiển thị"]
+    }
+  ],
+  "Quiz: Multithread": [
+    {
+      "question": "Phát biểu nào sau đây là đúng về Thread/Runnable và AsyncTask?",
+      "type": "single",
+      "options": [
+        {
+          "text": "Runnable là một lớp đại diện cho “công nhân”, còn Thread chỉ là interface mô tả tác vụ.",
+          "isCorrect": false
+        },
+        {
+          "text": "Khi dùng Thread với Runnable, cần gọi start() (không gọi trực tiếp run()), và doInBackground() của AsyncTask không được chạm vào UI; AsyncTask đã deprecated từ Android 11.",
+          "isCorrect": true
+        },
+        {
+          "text": "Có thể cập nhật UI trực tiếp từ doInBackground() nếu dùng publishProgress().",
+          "isCorrect": false
+        },
+        {
+          "text": "AsyncTask không có các hook vòng đời như onPreExecute() hay onPostExecute().",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswers": [
+        "Khi dùng Thread với Runnable, cần gọi start() (không gọi trực tiếp run()), và doInBackground() của AsyncTask không được chạm vào UI; AsyncTask đã deprecated từ Android 11."
+      ]
+    },
+    {
+      "question": "Khi một background thread muốn cập nhật UI thông qua cơ chế Looper/Handler trên Android, trình tự nào là đúng?",
+      "type": "single",
+      "options": [
+        {
+          "text": "Background thread cập nhật UI trực tiếp → MainLooper ghi vào MessageQueue → Handler xử lý.",
+          "isCorrect": false
+        },
+        {
+          "text": "MainLooper tự tạo Runnable và đẩy vào MessageQueue → Background thread lấy ra và xử lý.",
+          "isCorrect": false
+        },
+        {
+          "text": "Background thread gọi uiHandler.post(...) → Runnable được đưa vào MessageQueue của MainLooper → Looper phân phát cho Handler tương ứng → Handler thực thi Runnable trên Main Thread để cập nhật UI.",
+          "isCorrect": true
+        },
+        {
+          "text": "Handler tạo Looper mới cho background thread rồi thực thi Runnable trên đó.",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswers": [
+        "Background thread gọi uiHandler.post(...) → Runnable được đưa vào MessageQueue của MainLooper → Looper phân phát cho Handler tương ứng → Handler thực thi Runnable trên Main Thread để cập nhật UI."
+      ]
+    },
+    {
+      "question": "Điểm khác biệt lớn nhất giữa Thread truyền thống và Coroutines trong Android là gì?",
+      "type": "single",
+      "options": [
+        { "text": "Coroutines chạy nhanh hơn CPU", "isCorrect": false },
+        {
+          "text": "Coroutines tự động quản lý vòng đời (lifecycle-safe)",
+          "isCorrect": true
+        },
+        { "text": "Thread không thể xử lý I/O", "isCorrect": false },
+        {
+          "text": "Coroutines chỉ dùng được trong MainActivity",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswers": ["Coroutines tự động quản lý vòng đời (lifecycle-safe)"]
+    },
+    {
+      "question": "Vì sao Coroutines giúp code dễ đọc hơn so với cách dùng Handler/AsyncTask?",
+      "type": "single",
+      "options": [
+        { "text": "Vì nó chạy song song nhiều hơn", "isCorrect": false },
+        {
+          "text": "Vì cú pháp suspend cho phép viết code bất đồng bộ theo cách tuần tự",
+          "isCorrect": true
+        },
+        { "text": "Vì nó không cần xử lý lỗi", "isCorrect": false },
+        { "text": "Vì nó chỉ có một luồng duy nhất", "isCorrect": false }
+      ],
+      "correctAnswers": [
+        "Vì cú pháp suspend cho phép viết code bất đồng bộ theo cách tuần tự"
+      ]
+    },
+    {
+      "question": "Trong việc xử lý lỗi và hủy tác vụ, Coroutines có lợi thế gì hơn cách cũ?",
+      "type": "single",
+      "options": [
+        { "text": "Không thể bị hủy giữa chừng", "isCorrect": false },
+        {
+          "text": "Bắt buộc phải gọi Thread.interrupt() thủ công",
+          "isCorrect": false
+        },
+        {
+          "text": "Hủy tự động theo scope và có cấu trúc try/catch, CoroutineExceptionHandler",
+          "isCorrect": true
+        },
+        { "text": "Không cần kiểm tra trạng thái tác vụ", "isCorrect": false }
+      ],
+      "correctAnswers": [
+        "Hủy tự động theo scope và có cấu trúc try/catch, CoroutineExceptionHandler"
+      ]
+    },
+    {
+      "question": "Scope nào tự động bị hủy khi ViewModel bị xóa (onCleared()), giúp tránh rò rỉ bộ nhớ?",
+      "type": "single",
+      "options": [
+        { "text": "lifecycleScope", "isCorrect": false },
+        { "text": "viewModelScope", "isCorrect": true },
+        { "text": "GlobalScope", "isCorrect": false },
+        { "text": "CoroutineScope(Dispatchers.IO)", "isCorrect": false }
+      ],
+      "correctAnswers": ["viewModelScope"]
+    },
+    {
+      "question": "Bạn cần gọi API mạng để lấy dữ liệu rồi cập nhật UI. Dispatcher nào phù hợp nhất cho phần gọi mạng?",
+      "type": "single",
+      "options": [
+        { "text": "Dispatchers.Main", "isCorrect": false },
+        { "text": "Dispatchers.IO", "isCorrect": true },
+        { "text": "Dispatchers.Default", "isCorrect": false },
+        { "text": "Dispatchers.Unconfined", "isCorrect": false }
+      ],
+      "correctAnswers": ["Dispatchers.IO"]
+    },
+    {
+      "question": "Khi huỷ Job cha trong structured concurrency, điều gì xảy ra?",
+      "type": "single",
+      "options": [
+        { "text": "Tất cả Job con cũng bị huỷ", "isCorrect": true },
+        { "text": "Chỉ Job cha bị huỷ", "isCorrect": false },
+        { "text": "Không ảnh hưởng tới các Job con", "isCorrect": false },
+        {
+          "text": "Chỉ các Job con đang chạy trên Main bị huỷ",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswers": ["Tất cả Job con cũng bị huỷ"]
+    },
+    {
+      "question": "Điểm khác biệt chính giữa blocking và suspending trong Kotlin Coroutine là gì?",
+      "type": "single",
+      "options": [
+        {
+          "text": "Blocking làm chậm ứng dụng hơn vì nó chạy nhiều coroutine cùng lúc",
+          "isCorrect": false
+        },
+        {
+          "text": "Blocking dừng toàn bộ thread, còn suspending chỉ tạm dừng coroutine mà không chặn thread",
+          "isCorrect": true
+        },
+        {
+          "text": "Suspending cần nhiều tài nguyên hơn vì mỗi coroutine chạy trên một thread riêng",
+          "isCorrect": false
+        },
+        {
+          "text": "Blocking chỉ được sử dụng trong hàm suspend",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswers": [
+        "Blocking dừng toàn bộ thread, còn suspending chỉ tạm dừng coroutine mà không chặn thread"
+      ]
+    },
+    {
+      "question": "Hàm launch {} trong coroutine có đặc điểm nào sau đây?",
+      "type": "single",
+      "options": [
+        {
+          "text": "Dùng để tạo coroutine mới và trả về kết quả",
+          "isCorrect": false
+        },
+        {
+          "text": "Dùng để tạo coroutine mới nhưng không trả về giá trị",
+          "isCorrect": true
+        },
+        { "text": "Dùng để chặn luồng hiện tại", "isCorrect": false },
+        {
+          "text": "Dùng để chuyển ngữ cảnh giữa các dispatcher",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswers": ["Dùng để tạo coroutine mới nhưng không trả về giá trị"]
+    }
+  ],
+  "Quiz: Step by step degisn an application": [
+    {
+      "question": "Bước đầu tiên khi bắt đầu thiết kế một ứng dụng Android là gì?",
+      "type": "single",
+      "options": [
+        { "text": "Tạo database", "isCorrect": false },
+        {
+          "text": "Phân tích yêu cầu và xác định chức năng (Requirement analysis)",
+          "isCorrect": true
+        },
+        { "text": "Viết mã cho UI", "isCorrect": false },
+        { "text": "Triển khai lên Google Play", "isCorrect": false }
+      ],
+      "correctAnswers": [
+        "Phân tích yêu cầu và xác định chức năng (Requirement analysis)"
+      ]
+    },
+    {
+      "question": "Thành phần UI nào phù hợp nhất để hiển thị danh sách lớn các phần tử có thể tái sử dụng?",
+      "type": "single",
+      "options": [
+        { "text": "LinearLayout", "isCorrect": false },
+        { "text": "RelativeLayout", "isCorrect": false },
+        { "text": "RecyclerView", "isCorrect": true },
+        { "text": "ScrollView", "isCorrect": false }
+      ],
+      "correctAnswers": ["RecyclerView"]
+    },
+    {
+      "question": "ConstraintLayout ra đời nhằm mục đích chính là",
+      "type": "single",
+      "options": [
+        {
+          "text": "Giảm số cấp layout lồng nhau, tăng hiệu năng UI",
+          "isCorrect": true
+        },
+        {
+          "text": "Giúp viết ít XML hơn so với LinearLayout",
+          "isCorrect": false
+        },
+        { "text": "Thay thế hoàn toàn FrameLayout", "isCorrect": false },
+        {
+          "text": "Tự động tạo giao diện đẹp mà không cần constraint",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswers": ["Giảm số cấp layout lồng nhau, tăng hiệu năng UI"]
+    },
+    {
+      "question": "LinearLayout sắp xếp các phần tử con theo hướng nào?",
+      "type": "single",
+      "options": [
+        { "text": "Luôn theo chiều ngang", "isCorrect": false },
+        {
+          "text": "Theo chiều dọc hoặc ngang tùy thuộc vào orientation",
+          "isCorrect": true
+        },
+        { "text": "Luôn theo chiều dọc", "isCorrect": false },
+        { "text": "Tự động sắp xếp theo kích thước view", "isCorrect": false }
+      ],
+      "correctAnswers": ["Theo chiều dọc hoặc ngang tùy thuộc vào orientation"]
+    },
+    {
+      "question": "FrameLayout được thiết kế chủ yếu để:",
+      "type": "single",
+      "options": [
+        { "text": "Hiển thị danh sách cuộn", "isCorrect": false },
+        {
+          "text": "Chồng nhiều view lên nhau (stacking views)",
+          "isCorrect": true
+        },
+        { "text": "Bố trí view theo bảng", "isCorrect": false },
+        { "text": "Tạo các animation phức tạp", "isCorrect": false }
+      ],
+      "correctAnswers": ["Chồng nhiều view lên nhau (stacking views)"]
+    },
+    {
+      "question": "Trong TableLayout, để nhóm các view thành một hàng ta dùng phần tử nào",
+      "type": "single",
+      "options": [
+        { "text": "TableRow", "isCorrect": true },
+        { "text": "TableColumn", "isCorrect": false },
+        { "text": "Row", "isCorrect": false },
+        { "text": "Column", "isCorrect": false }
+      ],
+      "correctAnswers": ["TableRow"]
+    },
+    {
+      "question": "Đặc Đặc điểm chính của FrameLayout là gì?",
+      "type": "single",
+      "options": [
+        {
+          "text": "Sắp xếp View chồng lên nhau, view sau nằm trên view trước",
+          "isCorrect": true
+        },
+        { "text": "Sắp xếp các View con theo chiều dọc", "isCorrect": false },
+        { "text": "Tự động chia layout thành lưới", "isCorrect": false },
+        {
+          "text": "Bắt buộc phải có ít nhất hai View con",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswers": [
+        "Sắp xếp View chồng lên nhau, view sau nằm trên view trước"
+      ]
+    },
+    {
+      "question": "Để thay đổi cách canh chữ trong TextView (trái, phải, giữa), nên dùng:",
+      "type": "single",
+      "options": [
+        { "text": "Cả A và C đều được, tùy API", "isCorrect": true },
+        { "text": "android:gravity", "isCorrect": false },
+        { "text": "android:layout_gravity", "isCorrect": false },
+        { "text": "android:textAlignment", "isCorrect": false }
+      ],
+      "correctAnswers": ["Cả A và C đều được, tùy API"]
+    },
+    {
+      "question": "android:gravity khác với android:layout_gravity ở điểm nào?",
+      "type": "single",
+      "options": [
+        {
+          "text": "gravity căn chỉnh nội dung trong View, layout_gravity căn chỉnh View parent",
+          "isCorrect": true
+        },
+        {
+          "text": "Không khác, cả hai đều căn chỉnh vị trí View",
+          "isCorrect": false
+        },
+        {
+          "text": "layout_gravity chỉ có tác dụng trong ConstraintLayout",
+          "isCorrect": false
+        },
+        { "text": "Cả hai chỉ hoạt động với TextView", "isCorrect": false }
+      ],
+      "correctAnswers": [
+        "gravity căn chỉnh nội dung trong View, layout_gravity căn chỉnh View parent"
+      ]
+    },
+    {
+      "question": "android:layout_width=\"match_parent\" có ý nghĩa gì?",
+      "type": "single",
+      "options": [
+        {
+          "text": "View chiếm toàn bộ chiều rộng của parent container",
+          "isCorrect": true
+        },
+        {
+          "text": "View chiếm toàn bộ chiều rộng của màn hình",
+          "isCorrect": false
+        },
+        { "text": "View giãn hết chiều cao", "isCorrect": false },
+        { "text": "Tự động theo kích thước nội dung", "isCorrect": false }
+      ],
+      "correctAnswers": ["View chiếm toàn bộ chiều rộng của parent container"]
+    },
+    {
+      "question": "ViewGroup trong Android có vai trò gì?",
+      "type": "single",
+      "options": [
+        {
+          "text": "Là lớp dùng để hiển thị nội dung văn bản",
+          "isCorrect": false
+        },
+        {
+          "text": "Là lớp cơ sở cho các thành phần giao diện có thể chứa View khác",
+          "isCorrect": true
+        },
+        { "text": "Dùng để quản lý sự kiện người dùng", "isCorrect": false },
+        {
+          "text": "Chỉ được dùng cho layout dạng danh sách",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswers": [
+        "Là lớp cơ sở cho các thành phần giao diện có thể chứa View khác"
+      ]
+    },
+    {
+      "question": "Nếu muốn hiển thị một vùng văn bản có thể cuộn được, ta nên dùng:",
+      "type": "single",
+      "options": [
+        { "text": "TextView", "isCorrect": false },
+        { "text": "ScrollView kết hợp với TextView", "isCorrect": true },
+        { "text": "RecyclerView", "isCorrect": false },
+        { "text": "ConstraintLayout", "isCorrect": false }
+      ],
+      "correctAnswers": ["ScrollView kết hợp với TextView"]
+    },
+    {
+      "question": "Khi nào nên dùng RelativeLayout thay vì LinearLayout?",
+      "type": "single",
+      "options": [
+        {
+          "text": "Khi cần sắp xếp các View phụ thuộc vị trí tương đối của nhau",
+          "isCorrect": true
+        },
+        {
+          "text": "Khi chỉ cần bố trí các View theo hàng dọc",
+          "isCorrect": false
+        },
+        { "text": "Khi muốn chồng các View lên nhau", "isCorrect": false },
+        {
+          "text": "Khi cần hiển thị danh sách dữ liệu lớn",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswers": [
+        "Khi cần sắp xếp các View phụ thuộc vị trí tương đối của nhau"
+      ]
+    },
+    {
+      "question": "View nào thường được dùng để tạo nút bấm trong Android?",
+      "type": "single",
+      "options": [
+        { "text": "ImageView", "isCorrect": false },
+        { "text": "TextView", "isCorrect": false },
+        { "text": "Button", "isCorrect": true },
+        { "text": "EditText", "isCorrect": false }
+      ],
+      "correctAnswers": ["Button"]
+    },
+    {
+      "question": "Trong vòng đời của Activity, phương thức nào được gọi khi Activity hiển thị lên màn hình và sẵn sàng tương tác với người dùng?",
+      "type": "single",
+      "options": [
+        { "text": "onCreate()", "isCorrect": false },
+        { "text": "onStart()", "isCorrect": false },
+        { "text": "onResume()", "isCorrect": true },
+        { "text": "onPause()", "isCorrect": false }
+      ],
+      "correctAnswers": ["onResume()"]
+    }
+  ],
+  "Quiz: Jetpack Compose Basics": [
+    {
+      "question": "Jetpack Compose được viết bằng ngôn ngữ nào?",
+      "type": "single",
+      "options": [
+        { "text": "Java", "isCorrect": false },
+        { "text": "Kotlin", "isCorrect": true },
+        { "text": "Dart", "isCorrect": false },
+        { "text": "XML", "isCorrect": false }
+      ],
+      "correctAnswers": ["Kotlin"]
+    },
+    {
+      "question": "Jetpack Compose thuộc mô hình lập trình nào?",
+      "type": "single",
+      "options": [
+        { "text": "Imperative (ra lệnh từng bước)", "isCorrect": false },
+        {
+          "text": "Declarative (khai báo theo trạng thái)",
+          "isCorrect": true
+        },
+        { "text": "Reactive", "isCorrect": false },
+        { "text": "Functional", "isCorrect": false }
+      ],
+      "correctAnswers": ["Declarative (khai báo theo trạng thái)"]
+    },
+    {
+      "question": "Trong Jetpack Compose, “State” là gì?",
+      "type": "single",
+      "options": [
+        { "text": "Một loại layout trong Compose", "isCorrect": false },
+        {
+          "text": "Dữ liệu điều khiển UI và có thể thay đổi theo thời gian",
+          "isCorrect": true
+        },
+        { "text": "Một hàm composable đặc biệt", "isCorrect": false },
+        {
+          "text": "Một biến toàn cục được hệ thống quản lý",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswers": [
+        "Dữ liệu điều khiển UI và có thể thay đổi theo thời gian"
+      ]
+    },
+    {
+      "question": "Cú pháp nào sau đây là đúng để khai báo một state có thể thay đổi?",
+      "type": "single",
+      "options": [
+        { "text": "val count = rememberSaveable(0)", "isCorrect": false },
+        { "text": "val count = mutableStateOf(0)", "isCorrect": false },
+        {
+          "text": "val count = remember { mutableStateOf(0) }",
+          "isCorrect": true
+        },
+        { "text": "val count = rememberState(0)", "isCorrect": false }
+      ],
+      "correctAnswers": ["val count = remember { mutableStateOf(0) }"]
+    },
+    {
+      "question": "Khi state thay đổi, điều gì sẽ xảy ra với giao diện trong Compose?",
+      "type": "single",
+      "options": [
+        { "text": "Toàn bộ ứng dụng được khởi động lại", "isCorrect": false },
+        {
+          "text": "UI sẽ tự động cập nhật lại phần liên quan (recompose)",
+          "isCorrect": true
+        },
+        { "text": "Cần gọi hàm refresh() để cập nhật", "isCorrect": false },
+        { "text": "Không có thay đổi nào xảy ra", "isCorrect": false }
+      ],
+      "correctAnswers": [
+        "UI sẽ tự động cập nhật lại phần liên quan (recompose)"
+      ]
+    },
+    {
+      "question": "Khi nào nên sử dụng rememberSaveable thay vì remember?",
+      "type": "single",
+      "options": [
+        {
+          "text": "Khi muốn giữ giá trị ngay cả khi xoay màn hình",
+          "isCorrect": true
+        },
+        { "text": "Khi chỉ cần lưu tạm trong RAM", "isCorrect": false },
+        {
+          "text": "Khi không cần giữ dữ liệu giữa các lần recompose",
+          "isCorrect": false
+        },
+        { "text": "Khi cần khai báo biến toàn cục", "isCorrect": false }
+      ],
+      "correctAnswers": ["Khi muốn giữ giá trị ngay cả khi xoay màn hình"]
+    },
+    {
+      "question": "Thành phần nào là “trái tim” của Jetpack Compose?",
+      "type": "single",
+      "options": [
+        { "text": "ViewModel", "isCorrect": false },
+        { "text": "Composable Function", "isCorrect": true },
+        { "text": "Activity", "isCorrect": false },
+        { "text": "LayoutInflater", "isCorrect": false }
+      ],
+      "correctAnswers": ["Composable Function"]
+    },
+    {
+      "question": "Component nào trong Jetpack Compose giúp “tạo khoảng cách” giữa các phần tử giao diện?",
+      "type": "single",
+      "options": [
+        { "text": "Divider", "isCorrect": false },
+        { "text": "Spacer", "isCorrect": true },
+        { "text": "Padding", "isCorrect": false },
+        { "text": "Box", "isCorrect": false }
+      ],
+      "correctAnswers": ["Spacer"]
+    },
+    {
+      "question": "Trong OutlinedTextField, khi muốn giới hạn người dùng chỉ nhập một dòng, cần sử dụng thuộc tính nào?",
+      "type": "single",
+      "options": [
+        { "text": "maxLines = 1", "isCorrect": false },
+        { "text": "singleLine = true", "isCorrect": true },
+        { "text": "lines = 1", "isCorrect": false },
+        { "text": "limitLine = true", "isCorrect": false }
+      ],
+      "correctAnswers": ["singleLine = true"]
+    },
+    {
+      "question": "Vai trò của Modifier trong Jetpack Compose là gì?",
+      "type": "single",
+      "options": [
+        { "text": "Dùng để thêm dữ liệu vào ViewModel", "isCorrect": false },
+        {
+          "text": "Dùng để điều chỉnh bố cục, kích thước và hiệu ứng của component",
+          "isCorrect": true
+        },
+        { "text": "Dùng để tạo hiệu ứng chuyển cảnh", "isCorrect": false },
+        { "text": "Dùng để khai báo theme toàn cục", "isCorrect": false }
+      ],
+      "correctAnswers": [
+        "Dùng để điều chỉnh bố cục, kích thước và hiệu ứng của component"
+      ]
+    },
+    {
+      "question": "Khi một biến mutableStateOf thay đổi, Compose sẽ làm gì?",
+      "type": "single",
+      "options": [
+        { "text": "Vẽ lại toàn bộ cây giao diện", "isCorrect": false },
+        {
+          "text": "Chỉ recompose các composable đang quan sát biến đó",
+          "isCorrect": true
+        },
+        { "text": "Khởi động lại Activity", "isCorrect": false },
+        {
+          "text": "Bỏ qua thay đổi nếu chưa gọi refresh()",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswers": ["Chỉ recompose các composable đang quan sát biến đó"]
+    },
+    {
+      "question": "Mục đích của “State hoisting” là gì?",
+      "type": "single",
+      "options": [
+        { "text": "Giúp giao diện thay đổi màu sắc", "isCorrect": false },
+        {
+          "text": "Kéo state từ composable con lên cha để quản lý tập trung",
+          "isCorrect": true
+        },
+        { "text": "Tăng tốc build", "isCorrect": false },
+        { "text": "Tạo hiệu ứng chuyển cảnh", "isCorrect": false }
+      ],
+      "correctAnswers": [
+        "Kéo state từ composable con lên cha để quản lý tập trung"
+      ]
+    },
+    {
+      "question": "ViewModel có ưu điểm gì so với rememberSaveable?",
+      "type": "single",
+      "options": [
+        {
+          "text": "Giữ dữ liệu ngay cả khi Activity bị hủy và tạo lại",
+          "isCorrect": true
+        },
+        { "text": "Chạy nhanh hơn trong mọi trường hợp", "isCorrect": false },
+        { "text": "Không cần context để hoạt động", "isCorrect": false },
+        { "text": "Dùng được trong mọi class Kotlin", "isCorrect": false }
+      ],
+      "correctAnswers": ["Giữ dữ liệu ngay cả khi Activity bị hủy và tạo lại"]
+    },
+    {
+      "question": "Component nào được dùng để “hiển thị văn bản tĩnh” trên màn hình?",
+      "type": "single",
+      "options": [
+        { "text": "Button", "isCorrect": false },
+        { "text": "TextField", "isCorrect": false },
+        { "text": "Text", "isCorrect": true },
+        { "text": "Spacer", "isCorrect": false }
+      ],
+      "correctAnswers": ["Text"]
+    },
+    {
+      "question": "Ưu điểm chính của Jetpack Compose so với XML truyền thống là gì?",
+      "type": "single",
+      "options": [
+        {
+          "text": "Giao diện được cập nhật tự động theo state",
+          "isCorrect": true
+        },
+        { "text": "Có nhiều widget hơn", "isCorrect": false },
+        { "text": "Không cần Kotlin để lập trình", "isCorrect": false },
+        { "text": "Không cần Android Studio", "isCorrect": false }
+      ],
+      "correctAnswers": ["Giao diện được cập nhật tự động theo state"]
+    },
+    {
+      "question": "Thuộc tính onCheckedChange thường được sử dụng với component nào?",
+      "type": "single",
+      "options": [
+        { "text": "Button", "isCorrect": false },
+        { "text": "Switch", "isCorrect": true },
+        { "text": "TextField", "isCorrect": false },
+        { "text": "Slider", "isCorrect": false }
+      ],
+      "correctAnswers": ["Switch"]
+    }
+  ],
+  "Quiz: UI Design & Copilot": [
+    {
+      "question": "Để bỏ một hình ảnh vào trong nút thì ta sử dụng gì?",
+      "type": "single",
+      "options": [
+        { "text": "Button", "isCorrect": false },
+        { "text": "Button và Image", "isCorrect": false },
+        { "text": "ImageButton", "isCorrect": true },
+        { "text": "Image", "isCorrect": false }
+      ],
+      "correctAnswers": ["ImageButton"]
+    },
+    {
+      "question": "Muốn xử lý Click trong RecyclerView phải tự viết trong?",
+      "type": "single",
+      "options": [
+        { "text": "OnItemClickListener", "isCorrect": false },
+        { "text": "Adapter", "isCorrect": true },
+        { "text": "Oncreate", "isCorrect": false },
+        { "text": "MainActivity", "isCorrect": false }
+      ],
+      "correctAnswers": ["Adapter"]
+    },
+    {
+      "question": "Trong Android, Switch thường được sử dụng khi nào?",
+      "type": "single",
+      "options": [
+        { "text": "Khi cần chọn nhiều mục cùng lúc", "isCorrect": false },
+        {
+          "text": "Khi cần bật/tắt một tính năng ngay lập tức",
+          "isCorrect": true
+        },
+        {
+          "text": "Khi cần chọn một mục duy nhất trong nhiều tùy chọn",
+          "isCorrect": false
+        },
+        { "text": "Khi muốn nhập dữ liệu văn bản", "isCorrect": false }
+      ],
+      "correctAnswers": ["Khi cần bật/tắt một tính năng ngay lập tức"]
+    },
+    {
+      "question": "Trong một nhóm RadioButton, để đảm bảo chỉ chọn một lựa chọn duy nhất, ta cần đặt các RadioButton trong",
+      "type": "single",
+      "options": [
+        { "text": "LinearLayout", "isCorrect": false },
+        { "text": "RadioGroup", "isCorrect": true },
+        { "text": "RelativeLayout", "isCorrect": false },
+        { "text": "FrameLayout", "isCorrect": false }
+      ],
+      "correctAnswers": ["RadioGroup"]
+    },
+    {
+      "question": "Khi nào phương thức onCreate() của Activity được gọi khi nào?",
+      "type": "single",
+      "options": [
+        {
+          "text": "Khi Activity hiển thị trên màn hình lần đầu",
+          "isCorrect": false
+        },
+        {
+          "text": "Khi Activity được khởi tạo (lần đầu tiên chạy)",
+          "isCorrect": true
+        },
+        {
+          "text": "Khi người dùng chuyển về Activity từ Recent Apps",
+          "isCorrect": false
+        },
+        { "text": "Khi Activity bị hủy hoàn toàn", "isCorrect": false }
+      ],
+      "correctAnswers": ["Khi Activity được khởi tạo (lần đầu tiên chạy)"]
+    },
+    {
+      "question": "onDestroy() luôn được gọi mỗi khi Activity bị hủy (kể cả khi hệ thống kill process)",
+      "type": "single",
+      "options": [
+        { "text": "Sai", "isCorrect": true },
+        { "text": "Đúng", "isCorrect": false }
+      ],
+      "correctAnswers": ["Sai"]
+    },
+    {
+      "question": "Khi mới tạo một project trong Android Studio, layout mặc định được sinh ra là loại nào?",
+      "type": "single",
+      "options": [
+        { "text": "Linear Layout", "isCorrect": false },
+        { "text": "Relative Layout", "isCorrect": false },
+        { "text": "Constraint Layout", "isCorrect": true },
+        { "text": "Frame Layout", "isCorrect": false }
+      ],
+      "correctAnswers": ["Constraint Layout"]
+    },
+    {
+      "question": "Trong RelativeLayout, để điều chỉnh vị trí của một View so với một View khác, ta sử dụng thuộc tính nào?",
+      "type": "single",
+      "options": [
+        { "text": "android:orientation", "isCorrect": false },
+        { "text": "android:gravity", "isCorrect": false },
+        { "text": "android:layout_below", "isCorrect": true },
+        { "text": "android:weight", "isCorrect": false }
+      ],
+      "correctAnswers": ["android:layout_below"]
+    },
+    {
+      "question": "Trong Edit Mode, Copilot có thể làm gì?",
+      "type": "single",
+      "options": [
+        { "text": "Tự động deploy ứng dụng", "isCorrect": false },
+        {
+          "text": "Chỉnh sửa/refactor code trong file được chọn",
+          "isCorrect": true
+        },
+        {
+          "text": "Tự động code ra một ứng dụng hoàn chỉnh",
+          "isCorrect": false
+        },
+        { "text": "Tạo ra một Pull Request", "isCorrect": false }
+      ],
+      "correctAnswers": ["Chỉnh sửa/refactor code trong file được chọn"]
+    },
+    {
+      "question": "Loại layout nào được Google khuyến nghị dùng cho UI phức tạp, hiện đại?",
+      "type": "single",
+      "options": [
+        { "text": "Linear Layout", "isCorrect": false },
+        { "text": "Relative Layout", "isCorrect": false },
+        { "text": "Constraint Layout", "isCorrect": true },
+        { "text": "Grid Layout", "isCorrect": false }
+      ],
+      "correctAnswers": ["Constraint Layout"]
+    },
+    {
+      "question": "Thuộc tính layout_weight trong LinearLayout dùng để làm gì?",
+      "type": "single",
+      "options": [
+        { "text": "Đặt lề cho view", "isCorrect": false },
+        {
+          "text": "Phân chia không gian còn lại giữa các view",
+          "isCorrect": true
+        },
+        {
+          "text": "Điều chỉnh khoảng cách giữa các view",
+          "isCorrect": false
+        },
+        { "text": "Căn giữa view", "isCorrect": false }
+      ],
+      "correctAnswers": ["Phân chia không gian còn lại giữa các view"]
+    },
+    {
+      "question": "Thành phần nào trong Android đại diện cho một màn hình giao diện người dùng?",
+      "type": "single",
+      "options": [
+        { "text": "Broadcast Receiver", "isCorrect": false },
+        { "text": "Activity", "isCorrect": true },
+        { "text": "Content Provider", "isCorrect": false },
+        { "text": "Service", "isCorrect": false }
+      ],
+      "correctAnswers": ["Activity"]
+    },
+    {
+      "question": "Thành phần nào sau đây là một ViewGroup trong Android?",
+      "type": "single",
+      "options": [
+        { "text": "TextView", "isCorrect": false },
+        { "text": "Button", "isCorrect": false },
+        { "text": "ImageView", "isCorrect": false },
+        { "text": "LinearLayout", "isCorrect": true }
+      ],
+      "correctAnswers": ["LinearLayout"]
+    },
+    {
+      "question": "Chế độ Ask Mode trong GitHub Copilot có đặc điểm gì?",
+      "type": "single",
+      "options": [
+        { "text": "Tự động sửa code", "isCorrect": false },
+        {
+          "text": "Hoạt động như cửa sổ chat thông minh trong IDE",
+          "isCorrect": true
+        },
+        { "text": "Tạo nhánh và commit code", "isCorrect": false },
+        { "text": "Chạy thử dự án Android", "isCorrect": false }
+      ],
+      "correctAnswers": ["Hoạt động như cửa sổ chat thông minh trong IDE"]
+    },
+    {
+      "question": "Để truy cập TextView trong layout từ code, bạn sử dụng phương thức nào?",
+      "type": "single",
+      "options": [
+        { "text": "setTextView(R.id.textView)", "isCorrect": false },
+        { "text": "getViewById(R.id.textView)", "isCorrect": false },
+        { "text": "getTextView(R.id.textView)", "isCorrect": false },
+        { "text": "findViewById(R.id.textView)", "isCorrect": true }
+      ],
+      "correctAnswers": ["findViewById(R.id.textView)"]
+    }
+  ],
+  "Quiz: Data Handling & Local Storage": [
+    {
+      "question": "Thành phần nào trong kiến trúc MVVM chịu trách nhiệm xử lý logic và xác thực dữ liệu trước khi ghi xuống bộ nhớ?",
+      "type": "single",
+      "options": [
+        { "text": "UI (Activity/Fragment)", "isCorrect": false },
+        { "text": "ViewModel", "isCorrect": true },
+        { "text": "Repository", "isCorrect": false },
+        { "text": "Model", "isCorrect": false }
+      ],
+      "correctAnswers": ["ViewModel"]
+    },
+    {
+      "question": "Mối quan hệ giữa Data Handling và Local Storage được mô tả chính xác nhất là:",
+      "type": "single",
+      "options": [
+        {
+          "text": "Hai thành phần hoạt động độc lập hoàn toàn",
+          "isCorrect": false
+        },
+        {
+          "text": "Local Storage chỉ dùng cho API online",
+          "isCorrect": false
+        },
+        {
+          "text": "Data Handling quyết định xử lý, Local Storage đảm bảo lưu trữ dữ liệu",
+          "isCorrect": true
+        },
+        {
+          "text": "Cả hai chỉ dùng trong giai đoạn phát triển ứng dụng",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswers": [
+        "Data Handling quyết định xử lý, Local Storage đảm bảo lưu trữ dữ liệu"
+      ]
+    },
+    {
+      "question": "Cơ chế lưu trữ của SharedPreferences trong Android là:",
+      "type": "single",
+      "options": [
+        {
+          "text": "Ghi các cặp key–value vào file XML trong bộ nhớ nội bộ",
+          "isCorrect": true
+        },
+        {
+          "text": "Ghi vào file JSON trong bộ nhớ ngoài",
+          "isCorrect": false
+        },
+        { "text": "Lưu trực tiếp lên SQLite", "isCorrect": false },
+        { "text": "Ghi vào tệp nhị phân", "isCorrect": false }
+      ],
+      "correctAnswers": [
+        "Ghi các cặp key–value vào file XML trong bộ nhớ nội bộ"
+      ]
+    },
+    {
+      "question": "Ưu điểm chính của DataStore (Jetpack) so với SharedPreferences là gì?",
+      "type": "single",
+      "options": [
+        { "text": "Cho phép lưu dữ liệu lớn hơn 10MB", "isCorrect": false },
+        {
+          "text": "Hỗ trợ lập trình bất đồng bộ và Reactive thông qua Kotlin Flow",
+          "isCorrect": true
+        },
+        { "text": "Dễ debug hơn", "isCorrect": false },
+        { "text": "Không cần coroutine để chạy", "isCorrect": false }
+      ],
+      "correctAnswers": [
+        "Hỗ trợ lập trình bất đồng bộ và Reactive thông qua Kotlin Flow"
+      ]
+    },
+    {
+      "question": "Trường hợp nào nên ưu tiên dùng DataStore?",
+      "type": "single",
+      "options": [
+        { "text": "Ứng dụng demo nhỏ", "isCorrect": false },
+        { "text": "Khi cần đọc/ghi đồng bộ", "isCorrect": false },
+        {
+          "text": "Ứng dụng lớn, cần hiệu năng và tính nhất quán cao",
+          "isCorrect": true
+        },
+        { "text": "Khi không có kết nối mạng", "isCorrect": false }
+      ],
+      "correctAnswers": ["Ứng dụng lớn, cần hiệu năng và tính nhất quán cao"]
+    },
+    {
+      "question": "Đặc điểm nổi bật của Internal Storage là gì?",
+      "type": "single",
+      "options": [
+        {
+          "text": "Chỉ ứng dụng hiện tại truy cập được và bị xóa khi gỡ cài đặt",
+          "isCorrect": true
+        },
+        {
+          "text": "Cho phép chia sẻ file giữa nhiều ứng dụng",
+          "isCorrect": false
+        },
+        { "text": "Lưu trữ trên thẻ nhớ SD", "isCorrect": false },
+        { "text": "Cần quyền WRITE_EXTERNAL_STORAGE", "isCorrect": false }
+      ],
+      "correctAnswers": [
+        "Chỉ ứng dụng hiện tại truy cập được và bị xóa khi gỡ cài đặt"
+      ]
+    },
+    {
+      "question": "External Storage thường được sử dụng khi nào?",
+      "type": "single",
+      "options": [
+        { "text": "Khi cần lưu dữ liệu tạm thời", "isCorrect": false },
+        { "text": "Khi cần bảo mật dữ liệu nhạy cảm", "isCorrect": false },
+        {
+          "text": "Khi cần lưu file media (ảnh, video) có thể chia sẻ với ứng dụng khác",
+          "isCorrect": true
+        },
+        { "text": "Khi không có quyền truy cập nội bộ", "isCorrect": false }
+      ],
+      "correctAnswers": [
+        "Khi cần lưu file media (ảnh, video) có thể chia sẻ với ứng dụng khác"
+      ]
+    },
+    {
+      "question": "Cơ chế Scoped Storage được Google giới thiệu để:",
+      "type": "single",
+      "options": [
+        {
+          "text": "Cho phép ứng dụng truy cập mọi thư mục dễ dàng hơn",
+          "isCorrect": false
+        },
+        { "text": "Giảm thời gian đọc file", "isCorrect": false },
+        {
+          "text": "Giới hạn quyền truy cập bộ nhớ, bảo vệ dữ liệu người dùng tốt hơn",
+          "isCorrect": true
+        },
+        { "text": "Hỗ trợ API file system của Windows", "isCorrect": false }
+      ],
+      "correctAnswers": [
+        "Giới hạn quyền truy cập bộ nhớ, bảo vệ dữ liệu người dùng tốt hơn"
+      ]
+    },
+    {
+      "question": "Trong SQLite, lớp nào hỗ trợ tạo và nâng cấp cơ sở dữ liệu?",
+      "type": "single",
+      "options": [
+        { "text": "SQLiteOpenHelper", "isCorrect": true },
+        { "text": "SQLiteCursor", "isCorrect": false },
+        { "text": "SQLiteManager", "isCorrect": false },
+        { "text": "SQLAdapter", "isCorrect": false }
+      ],
+      "correctAnswers": ["SQLiteOpenHelper"]
+    },
+    {
+      "question": "Trong Room, annotation nào dùng để định nghĩa bảng dữ liệu?",
+      "type": "single",
+      "options": [
+        { "text": "@Entity", "isCorrect": true },
+        { "text": "@Dao", "isCorrect": false },
+        { "text": "@Database", "isCorrect": false },
+        { "text": "@Table", "isCorrect": false }
+      ],
+      "correctAnswers": ["@Entity"]
+    },
+    {
+      "question": "Ưu điểm chính của Room so với SQLite thuần là:",
+      "type": "single",
+      "options": [
+        {
+          "text": "Cho phép lưu file nhị phân trực tiếp",
+          "isCorrect": false
+        },
+        {
+          "text": "Giảm lỗi, kiểm tra truy vấn SQL khi biên dịch và dễ bảo trì",
+          "isCorrect": true
+        },
+        { "text": "Không cần khai báo Entity", "isCorrect": false },
+        {
+          "text": "Hỗ trợ đọc/ghi đồng bộ trên UI thread",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswers": [
+        "Giảm lỗi, kiểm tra truy vấn SQL khi biên dịch và dễ bảo trì"
+      ]
+    },
+    {
+      "question": "Từ Android 13 trở lên, quyền truy cập media files được tách riêng thành:",
+      "type": "single",
+      "options": [
+        {
+          "text": "READ_MEDIA_IMAGES, READ_MEDIA_VIDEO, READ_MEDIA_AUDIO",
+          "isCorrect": true
+        },
+        { "text": "READ_ALL_STORAGE", "isCorrect": false },
+        { "text": "READ_FILE_MEDIA", "isCorrect": false },
+        { "text": "ACCESS_MEDIA_PERMISSION", "isCorrect": false }
+      ],
+      "correctAnswers": [
+        "READ_MEDIA_IMAGES, READ_MEDIA_VIDEO, READ_MEDIA_AUDIO"
+      ]
+    },
+    {
+      "question": "API nào cho phép người dùng chủ động chọn file hoặc thư mục để cấp quyền truy cập cho ứng dụng?",
+      "type": "single",
+      "options": [
+        { "text": "MediaStore API", "isCorrect": false },
+        { "text": "Storage Access Framework (SAF)", "isCorrect": true },
+        { "text": "FileManager API", "isCorrect": false },
+        { "text": "ExternalProvider API", "isCorrect": false }
+      ],
+      "correctAnswers": ["Storage Access Framework (SAF)"]
+    },
+    {
+      "question": "Android Keystore được dùng để làm gì?",
+      "type": "single",
+      "options": [
+        {
+          "text": "Lưu trữ khóa mã hóa trong phần cứng, bảo vệ dữ liệu nhạy cảm",
+          "isCorrect": true
+        },
+        { "text": "Nén file để tiết kiệm dung lượng", "isCorrect": false },
+        {
+          "text": "Tăng tốc độ đọc/ghi file trong cache",
+          "isCorrect": false
+        },
+        { "text": "Lưu trữ ảnh hoặc video", "isCorrect": false }
+      ],
+      "correctAnswers": [
+        "Lưu trữ khóa mã hóa trong phần cứng, bảo vệ dữ liệu nhạy cảm"
+      ]
+    },
+    {
+      "question": "Nguyên tắc quan trọng nhất trong Best Practices về Local Storage là:",
+      "type": "single",
+      "options": [
+        {
+          "text": "Lưu mọi dữ liệu vào External Storage để tiện chia sẻ",
+          "isCorrect": false
+        },
+        {
+          "text": "Lưu dữ liệu cần thiết, mã hóa thông tin nhạy cảm và chọn lưu trữ phù hợp",
+          "isCorrect": true
+        },
+        {
+          "text": "Gộp tất cả dữ liệu vào một file duy nhất",
+          "isCorrect": false
+        },
+        { "text": "Sử dụng SQLite cho mọi loại dữ liệu", "isCorrect": false }
+      ],
+      "correctAnswers": [
+        "Lưu dữ liệu cần thiết, mã hóa thông tin nhạy cảm và chọn lưu trữ phù hợp"
+      ]
+    }
+  ]
+}
